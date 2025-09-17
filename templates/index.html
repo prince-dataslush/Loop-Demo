@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loop Community JSON Optimizer</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css" rel="stylesheet">
+    <link href="{{ url_for('static', filename='css/style.css') }}" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Loop Community JSON Optimizer</h1>
+            <p>Transform Loop Community song data with AI-powered SEO optimization</p>
+        </header>
+
+        <div class="input-section">
+            <div class="url-input-container">
+                <label for="url-input">Loop Community Song URL:</label>
+                <div class="input-group">
+                    <input 
+                        type="url" 
+                        id="url-input" 
+                        placeholder="https://loopcommunity.com/songs/your-song-url"
+                        class="url-input"
+                    >
+                    <button id="scrape-btn" class="btn btn-primary">
+                        Fetch JSON
+                    </button>
+                </div>
+                <div id="url-error" class="error-message" style="display: none;"></div>
+            </div>
+        </div>
+
+        <div class="json-section" id="json-section" style="display: none;">
+            <div class="json-header">
+                <h2>JSON Data Comparison</h2>
+                <button id="optimize-btn" class="btn btn-secondary">
+                    Optimize with AI
+                </button>
+            </div>
+
+            <div class="json-container">
+                <div class="json-panel">
+                    <div class="panel-header">
+                        <h3>Original JSON</h3>
+                        <button class="copy-btn" data-target="original-json">Copy</button>
+                    </div>
+                    <div class="json-content">
+                        <pre><code id="original-json" class="language-json"></code></pre>
+                    </div>
+                </div>
+
+                <div class="json-panel">
+                    <div class="panel-header">
+                        <h3>Full Optimized JSON</h3>
+                        <div class="panel-actions">
+                            <button class="copy-btn" data-target="optimized-json" style="display: none;">Copy</button>
+                            <button id="download-btn" class="btn btn-download" style="display: none;">Download</button>
+                        </div>
+                    </div>
+                    <div class="json-content">
+                        <div id="optimization-placeholder" class="placeholder">
+                            Click "Optimize with AI" to generate the complete optimized JSON structure
+                        </div>
+                        <pre style="display: none;"><code id="optimized-json" class="language-json"></code></pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="seo-changes-section" id="seo-changes-section" style="display: none;">
+            <div class="seo-header">
+                <h2>SEO Improvements Made</h2>
+                <p>Here are the specific changes and their impact on search engine optimization:</p>
+            </div>
+            
+            <div class="seo-changes-grid" id="seo-changes-grid">
+                <!-- SEO changes will be populated here -->
+            </div>
+        </div>
+
+        <div id="loading-overlay" class="loading-overlay" style="display: none;">
+            <div class="loading-content">
+                <div class="loading-spinner"></div>
+                <p id="loading-text">Processing your request...</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-core.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-json.min.js"></script>
+    <script src="{{ url_for('static', filename='js/app.js') }}?v=1234"></script>
+</body>
+</html>
