@@ -137,7 +137,7 @@ header p {
 }
 
 .json-header h2 {
-    color: #333;
+    color: white;
     font-size: 1.8rem;
 }
 
@@ -294,7 +294,7 @@ header p {
 }
 
 .overall-score-card .seo-change-header {
-    color: #4caf50;
+    color: #00bcd4;
     font-size: 20px;
 }
 
@@ -343,7 +343,7 @@ header p {
 
 .improvement-badge {
     text-align: center;
-    background: linear-gradient(135deg, #4caf50, #388e3c);
+    background: linear-gradient(135deg, #00bcd4, #0097a7);
     color: white;
     padding: 8px 16px;
     border-radius: 20px;
@@ -447,6 +447,57 @@ header p {
     border-radius: 8px;
     text-align: center;
     font-weight: 500;
+}
+
+.themes-section {
+    margin: 40px 0;
+    padding: 30px;
+    background: #2d2d2d;
+    border-radius: 12px;
+    border: 1px solid #404040;
+}
+
+.themes-header h2 {
+    color: #00bcd4;
+    font-size: 1.8rem;
+    margin-bottom: 8px;
+}
+
+.themes-header p {
+    color: #b0b0b0;
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+}
+
+.themes-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.theme-tag {
+    background: linear-gradient(135deg, #00bcd4, #0097a7);
+    color: white;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 500;
+    display: inline-block;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.theme-tag:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(156, 39, 176, 0.3);
+}
+
+.theme-tag.primary {
+    background: linear-gradient(135deg, #00bcd4, #0097a7);
+}
+
+.theme-tag.secondary {
+    background: linear-gradient(135deg, #00bcd4, #0097a7);
 }
 
 .json-content {

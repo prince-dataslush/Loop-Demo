@@ -137,6 +137,10 @@ class JSONOptimizer {
 
             // Display the full optimized JSON and SEO changes
             this.displayOptimizedJSON(data.full_optimized_json);
+            // Display themes if available
+            if (data.optimized_data && data.optimized_data.themes_and_categories) {
+                this.displayThemes(data.optimized_data.themes_and_categories);
+            }
             // Display SEO comparison results
             this.displaySEOComparison(data.seo_comparison);
 
@@ -294,6 +298,43 @@ class JSONOptimizer {
         `;
         
         return card;
+    }
+
+    displayThemes(themes) {
+        const themesSection = document.getElementById('themes-section');
+        const themesGrid = document.getElementById('themes-grid');
+        
+        // Clear existing content
+        themesGrid.innerHTML = '';
+        
+        if (!themes || !Array.isArray(themes) || themes.length === 0) {
+            themesSection.style.display = 'none';
+            return;
+        }
+        
+        // Create theme tags
+        themes.forEach((theme, index) => {
+            const themeTag = document.createElement('div');
+            themeTag.className = 'theme-tag';
+            
+            // Add different classes for visual variety
+            if (index === 0) {
+                themeTag.classList.add('primary');
+            } else if (index === 1) {
+                themeTag.classList.add('secondary');
+            }
+            
+            themeTag.textContent = theme;
+            themesGrid.appendChild(themeTag);
+        });
+        
+        // Show the themes section
+        themesSection.style.display = 'block';
+        
+        // Scroll to themes section
+        setTimeout(() => {
+            themesSection.scrollIntoView({ behavior: 'smooth' });
+        }, 300);
     }
 
     createKeyBenefitsCard(benefits) {

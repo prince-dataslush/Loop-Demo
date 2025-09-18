@@ -119,6 +119,42 @@ def optimize_with_ai():
         if not original_data or not song_slug:
             return jsonify({'error': 'Missing original data or song slug'}), 400
         
+        # Extract thematic data from original JSON
+        thematic_data = {}
+        try:
+            models = original_data.get("props", {}).get("pageProps", {}).get("snapshot", {}).get("data", {}).get("models", [])
+            song_model = next((model for model in models if model.get("type") == "song"), {})
+            
+            if song_model:
+                # Extract songwriters
+                songwriter_ids = song_model.get("songwriters", [])
+                songwriter_models = [model for model in models if model.get("type") == "user" and model.get("id") in songwriter_ids]
+                songwriter_names = [model.get("name", "") for model in songwriter_models if model.get("name")]
+                
+                thematic_data.update({
+                    "songwriters": songwriter_names,
+                    "ccli_number": song_model.get("ccliNumber", ""),
+                    "publishing_info": song_model.get("publishingInfo", ""),
+                    "song_select_link": song_model.get("songSelectLink", ""),
+                    "youtube_link": song_model.get("youtubeLink", ""),
+                    "purchase_counter": song_model.get("purchaseCounter", 0),
+                    "duration": song_model.get("duration", ""),
+                })
+                
+            # Extract multitrack data for themes
+            multitrack_models = [model for model in models if model.get("type") == "multitrack"]
+            if multitrack_models:
+                multitrack = multitrack_models[0]  # Get first multitrack
+                thematic_data.update({
+                    "key": multitrack.get("key", ""),
+                    "bpm": multitrack.get("bpm", ""),
+                    "time_signature": multitrack.get("timeSignature", ""),
+                    "multitrack_type": multitrack.get("multitrackType", ""),
+                })
+                
+        except Exception as e:
+            print(f"Error extracting thematic data: {e}")
+
         # Create prompt for Gemini
         prompt = f"""
         You are an SEO expert analyzing Loop Community song data. Based on the following JSON data for a worship song, create comprehensive SEO optimizations.
@@ -126,12 +162,25 @@ def optimize_with_ai():
         Original JSON Data:
         {json.dumps(original_data, indent=2)}
 
+        Extracted Thematic Data:
+        {json.dumps(thematic_data, indent=2)}
+
+        Use the thematic data (songwriters, CCLI number, key, BPM, etc.) to create more targeted and relevant SEO content.
+
         Please provide SEO optimizations in this exact JSON format:
         {{
             "page_title": "SEO-optimized title tag for better search rankings",
             "meta_description": "Compelling meta description with social proof for higher CTR",
             "image_alt_text": "Keyword-rich alt text for better accessibility and SEO",
             "seo_content_body": "Engaging content with worship keywords for on-page SEO",
+            "themes_and_categories": [
+                "Worship",
+                "Contemporary Christian",
+                "Praise",
+                "Adoration",
+                "Faith",
+                "Specific themes based on song content and lyrics"
+            ],
             "internal_linking_suggestions": [
                 {{
                     "anchor_text": "relevant anchor text",
@@ -165,6 +214,13 @@ def optimize_with_ai():
         }}
 
         Focus on worship music keywords, community engagement, and Loop Community branding.
+        
+        IMPORTANT: Generate relevant themes based on the song title, artist, and content. Consider:
+        - Song title meaning and spiritual themes
+        - Artist's typical worship style
+        - Musical elements (key, tempo, style)
+        - Lyrical themes if apparent from title
+        - Worship service contexts where this song would be used
         """
         
         # Call Gemini API
