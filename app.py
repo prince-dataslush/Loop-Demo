@@ -178,12 +178,7 @@ def optimize_with_ai():
             "image_alt_text": "Keyword-rich alt text for better accessibility and SEO",
             "seo_content_body": "Engaging content with worship keywords for on-page SEO",
             "themes_and_categories": [
-                "Worship",
-                "Contemporary Christian",
-                "Praise",
-                "Adoration",
-                "Faith",
-                "Specific themes based on song content and lyrics"
+                "Generate exactly 10 specific themes based on THIS song's title, artist, and content - do not use generic examples"
             ],
             "relevant_scriptures": [
                 {{
@@ -231,18 +226,23 @@ def optimize_with_ai():
 
         Focus on worship music keywords, community engagement, and Loop Community branding.
         
-        IMPORTANT: Generate relevant themes and scripture passages based on the song title, artist, and content. Consider:
-        - Song title meaning and spiritual themes
-        - Artist's typical worship style
-        - Musical elements (key, tempo, style)
-        - Lyrical themes if apparent from title
-        - Worship service contexts where this song would be used
+        CRITICAL: You MUST generate unique, song-specific themes and scripture passages. DO NOT use generic examples.
+        
+        For themes_and_categories, analyze THIS specific song and generate exactly 10 and more related themes based on:
+        - The exact song title meaning and spiritual message
+        - This specific artist's worship style and typical themes
+        - Musical elements (key, tempo, style) from the thematic data
+        - Spiritual themes that would resonate with this particular song
+        - Specific worship contexts where THIS song would be most effective
+        
+        Examples of 10 song-specific themes might be:
+        - For "I Know a Name": Identity in Christ, Power of Jesus' Name, Spiritual Authority, Victory Over Darkness, Divine Protection, Faith Declaration, Overcoming Fear, Spiritual Warfare, God's Sovereignty, Personal Testimony
+        - For "Goodness of God": God's Faithfulness, Divine Goodness, Testimony, Gratitude, God's Love, Worship, Praise, Thankfulness, God's Character, Life Transformation
         
         For scripture passages, select 2-3 verses that:
-        - Directly relate to the song's spiritual message or theme
-        - Would be meaningful for worship leaders and pastors
-        - Connect to common sermon topics or worship themes
-        - Are well-known and frequently referenced in worship contexts
+        - Directly connect to THIS song's specific spiritual message
+        - Would be meaningful for worship leaders planning around THIS song's themes
+        - Complement the unique message of THIS particular song
         """
         
         # Call Gemini API
