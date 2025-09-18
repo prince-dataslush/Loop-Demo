@@ -6279,593 +6279,6 @@
               {
                 "__META__": {
                   "fields": [
-                    "slug",
-                    "mp3Sample",
-                    "bpm",
-                    "isrcCode",
-                    "key",
-                    "multitrackType",
-                    "timeSignature",
-                    "waveform",
-                    "sampleStart",
-                    "sampleDuration",
-                    "duration",
-                    "primeOnlyPrice",
-                    "chordChartPrice",
-                    "publishedAt",
-                    "createdAt",
-                    "updatedAt",
-                    "clickCounter",
-                    "purchaseCounter",
-                    "sectionMarkersPresent",
-                    "highlighted",
-                    "filesAccessible"
-                  ],
-                  "id": "29491",
-                  "jsonapiLinks": {
-                    "chordChartPdf": "/downloads/multitracks/29491/chord_chart_pdf",
-                    "chordChartPreview": "/downloads/multitracks/29491/chord_chart_preview"
-                  },
-                  "jsonapiMeta": {
-                    "likesCount": 23
-                  },
-                  "jsonapiPersisted": true,
-                  "jsonapiRefLinks": {},
-                  "jsonapiRefMeta": {
-                    "producerUpload": {
-                      "included": false
-                    },
-                    "product": {
-                      "included": false
-                    },
-                    "productVariants": {
-                      "included": false
-                    },
-                    "tracks": {
-                      "included": false
-                    }
-                  },
-                  "refs": {
-                    "players": {
-                      "model": "player",
-                      "type": 1
-                    },
-                    "producer": {
-                      "model": "users",
-                      "type": 0
-                    },
-                    "product": {
-                      "model": "products",
-                      "type": 0
-                    },
-                    "productVariants": {
-                      "model": "product_variants",
-                      "type": 1
-                    },
-                    "song": {
-                      "model": "songs",
-                      "type": 0
-                    },
-                    "tracks": {
-                      "model": "tracks",
-                      "type": 1
-                    }
-                  },
-                  "type": "multitracks"
-                },
-                "bpm": 150,
-                "chordChartPrice": "$1.99",
-                "clickCounter": 72923,
-                "createdAt": "2024-05-02T13:17:28.805-05:00",
-                "duration": "296.05",
-                "filesAccessible": true,
-                "highlighted": false,
-                "isrcCode": "US-PJT-24-00006",
-                "key": "a_flat",
-                "mp3Sample": {
-                  "filename": "SAMPLE.mp3",
-                  "size": 4736731,
-                  "url": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/multitracks//fd10d90e629f056ed082604d75d94a08.mp3"
-                },
-                "multitrackType": "master",
-                "players": [],
-                "primeOnlyPrice": "$29.99",
-                "producer": "539406",
-                "productVariants": [],
-                "publishedAt": "2024-05-03T06:47:24.796-05:00",
-                "purchaseCounter": 1893,
-                "sampleDuration": 148,
-                "sampleStart": 59,
-                "sectionMarkersPresent": true,
-                "slug": "goodbye-yesterday-by-elevation-rhythm-29491",
-                "song": "21401",
-                "timeSignature": "4/4",
-                "tracks": [],
-                "updatedAt": "2024-07-30T15:29:08.178-05:00",
-                "waveform": {
-                  "duration": 296.045715,
-                  "left": [
-                    0,
-                    0,
-                    0,
-                    0,
-                    0,
-                    0.83,
-                    0.8,
-                    0.81,
-                    0.8,
-                    0.82,
-                    0.81,
-                    0.82,
-                    0.82,
-                    0.8,
-                    0.81,
-                    0.82,
-                    0.83,
-                    0.8,
-                    0.81,
-                    0.81,
-                    0.8,
-                    0.81,
-                    0.81,
-                    0.81,
-                    0.78,
-                    0.82,
-                    0.81,
-                    0.81,
-                    0.81,
-                    0.8,
-                    0.81,
-                    0.82,
-                    0.95,
-                    0.98,
-                    0.89,
-                    0.8,
-                    0.81,
-                    0.82,
-                    0.8,
-                    0.81,
-                    0.8,
-                    0.81,
-                    0.81,
-                    0.82,
-                    0.82,
-                    0.8,
-                    0.8,
-                    0.82,
-                    0.82,
-                    0.81,
-                    0.82,
-                    0.82,
-                    0.83,
-                    0.8,
-                    0.8,
-                    0.82,
-                    0.81,
-                    0.81,
-                    0.79,
-                    0.81,
-                    0.8,
-                    0.8,
-                    0.81,
-                    0.8,
-                    0.83,
-                    0.82,
-                    0.88,
-                    0.95,
-                    0.97,
-                    0.99,
-                    0.87,
-                    0.9,
-                    0.83,
-                    0.85,
-                    0.86,
-                    0.85,
-                    0.85,
-                    0.88,
-                    0.85,
-                    0.89,
-                    0.88,
-                    0.85,
-                    0.89,
-                    0.86,
-                    0.87,
-                    0.89,
-                    0.84,
-                    0.88,
-                    0.89,
-                    0.85,
-                    0.86,
-                    0.86,
-                    0.85,
-                    0.86,
-                    0.84,
-                    0.84,
-                    0.83,
-                    0.87,
-                    0.86,
-                    0.85,
-                    0.86,
-                    0.78,
-                    0.84,
-                    0.97,
-                    1,
-                    0.93,
-                    0.83,
-                    0.85,
-                    0.81,
-                    0.86,
-                    0.85,
-                    0.82,
-                    0.87,
-                    0.88,
-                    0.85,
-                    0.84,
-                    0.89,
-                    0.86,
-                    0.89,
-                    0.87,
-                    0.85,
-                    0.82,
-                    0.84,
-                    0.89,
-                    0.85,
-                    0.87,
-                    0.83,
-                    0.82,
-                    0.84,
-                    0.88,
-                    0.88,
-                    0.81,
-                    0.87,
-                    0.86,
-                    0.85,
-                    0.86,
-                    0.84,
-                    0.82,
-                    0.95,
-                    0.97,
-                    0.99,
-                    0.86,
-                    0.82,
-                    0.83,
-                    0.82,
-                    0.91,
-                    0.87,
-                    0.86,
-                    0.84,
-                    0.74,
-                    0.76,
-                    0.73,
-                    0.71,
-                    0.65,
-                    0.75,
-                    0.75,
-                    0.72,
-                    0.67,
-                    0.69,
-                    0.89,
-                    0.86,
-                    0.86,
-                    0.85,
-                    0.86,
-                    0.91,
-                    0.9,
-                    0.92,
-                    0.88,
-                    0.84,
-                    0.91,
-                    0.9,
-                    0.88,
-                    0.88,
-                    0.88,
-                    0.97,
-                    0.99,
-                    0.92,
-                    0.86,
-                    0.87,
-                    0.89,
-                    0.87,
-                    0.87,
-                    0.89,
-                    0.87,
-                    0.89,
-                    0.89,
-                    0.85,
-                    0.88,
-                    0.89,
-                    0.86,
-                    0.87,
-                    0.83,
-                    0.81,
-                    0.85,
-                    0.83,
-                    0.9,
-                    0.81,
-                    0.8,
-                    0.73,
-                    0.71,
-                    0.88,
-                    0.87,
-                    0.79,
-                    0.78,
-                    0.76,
-                    0.86,
-                    0.87,
-                    0.79,
-                    0.79,
-                    0.98,
-                    0.99,
-                    0.99,
-                    0.9,
-                    0.83,
-                    0.8,
-                    0.88,
-                    0.86,
-                    0.89,
-                    0.86,
-                    0.91,
-                    0.89,
-                    0.86,
-                    0.9,
-                    0.88,
-                    0.89,
-                    0.86,
-                    0.85,
-                    0.88,
-                    0.86,
-                    0.87,
-                    0.85,
-                    0.89,
-                    0.9,
-                    0.9,
-                    0.89,
-                    0.88,
-                    0.87,
-                    0.87,
-                    0.86,
-                    0.86,
-                    0.87,
-                    0.92,
-                    0.86,
-                    0.88,
-                    0.87,
-                    0.99,
-                    0.99,
-                    0.94,
-                    0.84,
-                    0.89,
-                    0.85,
-                    0.87,
-                    0.89,
-                    0.85,
-                    0.89,
-                    0.89,
-                    0.9,
-                    0.86,
-                    0.9,
-                    0.87,
-                    0.9,
-                    0.9,
-                    0.85,
-                    0.87,
-                    0.88,
-                    0.88,
-                    0.88,
-                    0.88,
-                    0.89,
-                    0.89,
-                    0.88,
-                    0.86,
-                    0.9,
-                    0.9,
-                    0.9,
-                    0.86,
-                    0.9,
-                    0.9,
-                    0.85,
-                    0.92,
-                    0.95,
-                    0.96,
-                    0.99,
-                    0.89,
-                    0.9,
-                    0.91,
-                    0.9,
-                    0.88,
-                    0.89,
-                    0.86,
-                    0.9,
-                    0.88,
-                    0.87,
-                    0.86,
-                    0.89,
-                    0.92,
-                    0.9,
-                    0.9,
-                    0.89,
-                    0.91,
-                    0.92,
-                    0.92,
-                    0.91,
-                    0.91,
-                    0.9,
-                    0.92,
-                    0.92,
-                    0.9,
-                    0.91,
-                    0.91,
-                    0.92,
-                    0.91,
-                    0.9,
-                    0.89,
-                    0.9,
-                    0.91,
-                    1,
-                    0.99,
-                    0.94,
-                    0.67,
-                    0.71,
-                    0.72,
-                    0.9,
-                    0.79,
-                    0.69,
-                    0.72,
-                    0.65,
-                    0.91,
-                    0.89,
-                    0.89,
-                    0.89,
-                    0.84,
-                    0.91,
-                    0.9,
-                    0.88,
-                    0.91,
-                    0.88,
-                    0.86,
-                    0.88,
-                    0.89,
-                    0.91,
-                    0.89,
-                    0.88,
-                    0.9,
-                    0.88,
-                    0.92,
-                    0.91,
-                    0.89,
-                    0.89,
-                    0.89,
-                    0.87,
-                    0.98,
-                    0.97,
-                    0.98,
-                    0.9,
-                    0.89,
-                    0.91,
-                    0.88,
-                    0.87,
-                    0.87,
-                    0.89,
-                    0.89,
-                    0.93,
-                    0.9,
-                    0.9,
-                    0.92,
-                    0.9,
-                    0.91,
-                    0.89,
-                    0.9,
-                    0.88,
-                    0.88,
-                    0.89,
-                    0.91,
-                    0.89,
-                    0.89,
-                    0.93,
-                    0.9,
-                    0.91,
-                    0.87,
-                    0.87,
-                    0.85,
-                    0.86,
-                    0.85,
-                    0.86,
-                    0.85,
-                    0.85,
-                    0.95,
-                    0.98,
-                    0.89,
-                    0.85,
-                    0.85,
-                    0.86,
-                    0.84,
-                    0.86,
-                    0.85,
-                    0.85,
-                    0.85,
-                    0.84,
-                    0.86,
-                    0.86,
-                    0.86,
-                    0.84,
-                    0.86,
-                    0.84,
-                    0.88,
-                    0.85,
-                    0.84,
-                    0.85,
-                    0.86,
-                    0.87,
-                    0.86,
-                    0.86,
-                    0.8,
-                    0.85,
-                    0.87,
-                    0.86,
-                    0.88,
-                    0.86,
-                    0.87,
-                    0.87,
-                    0.91,
-                    0.96,
-                    0.98,
-                    1,
-                    0.87,
-                    0.89,
-                    0.88,
-                    0.92,
-                    0.91,
-                    0.88,
-                    0.91,
-                    0.9,
-                    0.9,
-                    0.86,
-                    0.91,
-                    0.87,
-                    0.89,
-                    0.9,
-                    0.88,
-                    0.9,
-                    0.94,
-                    0.9,
-                    0.91,
-                    0.89,
-                    0.9,
-                    0.9,
-                    0.88,
-                    0.91,
-                    0.91,
-                    0.9,
-                    0.92,
-                    0.91,
-                    0.9,
-                    0.89,
-                    0.91,
-                    0.89,
-                    0.89,
-                    0.96,
-                    0.99,
-                    0.91,
-                    0.77,
-                    0.9,
-                    0.74,
-                    0.7,
-                    0.63,
-                    0.6,
-                    0.52,
-                    0.45,
-                    0.39,
-                    0.26,
-                    0.11,
-                    0,
-                    0,
-                    0
-                  ]
-                }
-              },
-              {
-                "__META__": {
-                  "fields": [
                     "uuid",
                     "email",
                     "username",
@@ -8845,1312 +8258,589 @@
               {
                 "__META__": {
                   "fields": [
-                    "uuid",
-                    "email",
-                    "username",
-                    "name",
-                    "role",
-                    "admin",
-                    "website",
-                    "about",
                     "slug",
-                    "profilePicture",
-                    "headerImage",
-                    "followed",
-                    "artist",
-                    "songwriter",
-                    "commissionUser",
-                    "invited",
-                    "facebook",
-                    "instagram",
-                    "itunes",
-                    "spotify",
-                    "twitter",
-                    "youtube",
-                    "primeSubscriptionProductType",
-                    "currentStanding",
-                    "standingDifference",
-                    "staffRole",
-                    "church",
-                    "location",
-                    "commissionAccountsCount",
-                    "emailDeliveryFailuresCount",
-                    "connectedToCcliAccount",
-                    "ccliIntegrationRejectedAt",
-                    "worshipToolsUserEmail",
-                    "notifyWhenLowCredits",
-                    "notifyOnCreditBundlePurchase",
-                    "upgradableMultitracks",
-                    "creditBalance",
-                    "storageUsage",
-                    "storageUsageLimit",
-                    "storageUsageWarningOffset"
-                  ],
-                  "id": "74879",
-                  "jsonapiMeta": {
-                    "albumsCount": 90,
-                    "compositionsCount": 0,
-                    "followedCount": 0,
-                    "followersCount": 70,
-                    "multitracksCount": 310,
-                    "patchBundlesCount": 0,
-                    "patchesCount": 0,
-                    "songsCount": 469
-                  },
-                  "jsonapiPersisted": true,
-                  "jsonapiRefLinks": {},
-                  "jsonapiRefMeta": {
-                    "userAccount": {
-                      "included": false
-                    }
-                  },
-                  "refs": {
-                    "billingAddress": {
-                      "model": "addresses",
-                      "type": 0
-                    },
-                    "commissionAccounts": {
-                      "model": "commission_accounts",
-                      "type": 1
-                    },
-                    "followings": {
-                      "model": "users",
-                      "type": 1
-                    },
-                    "loginDetails": {
-                      "model": "login_details",
-                      "type": 0
-                    },
-                    "memberTeams": {
-                      "model": "teams",
-                      "type": 1
-                    },
-                    "multitrackUpload": {
-                      "model": "multitrack_uploads",
-                      "type": 0
-                    },
-                    "payeeAddress": {
-                      "model": "addresses",
-                      "type": 0
-                    },
-                    "personalMultitrack": {
-                      "model": "personal_multitracks",
-                      "type": 0
-                    },
-                    "personalMultitrackUpload": {
-                      "model": "personal_multitrack_uploads",
-                      "type": 0
-                    },
-                    "primeSubscription": {
-                      "model": "subscriptions",
-                      "type": 0
-                    },
-                    "primeSubscriptionProduct": {
-                      "model": "subscription_product",
-                      "type": 0
-                    },
-                    "producerRequest": {
-                      "model": "producer_requests",
-                      "type": 0
-                    },
-                    "producerUpload": {
-                      "model": "producer_uploads",
-                      "type": 0
-                    },
-                    "shippingAddress": {
-                      "model": "addresses",
-                      "type": 0
-                    },
-                    "team": {
-                      "model": "teams",
-                      "type": 0
-                    },
-                    "userAccount": {
-                      "model": "accounts",
-                      "type": 0
-                    }
-                  },
-                  "type": "users"
-                },
-                "about": "We are empowering worship leaders and musicians online towards their calling, with in depth craft training and genuine heart training. Know your instrument - Love your God.",
-                "admin": false,
-                "artist": true,
-                "commissionAccounts": [],
-                "commissionUser": true,
-                "currentStanding": null,
-                "email": "finance@worshipinitiative.com",
-                "facebook": "https://www.facebook.com/theworshipinitiative",
-                "followed": null,
-                "followings": [],
-                "headerImage": {
-                  "heroUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/public/4a310e81ad78b5b14b25fcf4b02fb299.jpg",
-                  "largeUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/public/e027a72e4d4b85255915e09e290ec504.jpg",
-                  "originalUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/public/d52e423d48d9eaf8e8815a6611d064c0.jpg",
-                  "smallUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/public/a3165f274f4a5564f27295b5fae6ff4a.jpg"
-                },
-                "instagram": "https://www.instagram.com/theworshipinitiative/",
-                "invited": false,
-                "itunes": "https://music.apple.com/WebObjects/MZStore.woa/wa/viewCollaboration?cc=us&ids=1467931124-15773765",
-                "memberTeams": [],
-                "name": "The Worship Initiative",
-                "primeSubscriptionProductType": "free",
-                "profilePicture": {
-                  "facebookUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/a037eb383d0aec4f6cf8161a48b7b260.png",
-                  "largeUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/64d532bde543d0106408dacdd2bfe7ea.png",
-                  "mediumUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/a176c56643062693aee70ff424368ab7.png",
-                  "originalUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/9c01c4718329638f85dc3f03b5b3f019.png",
-                  "preloaderUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/06bfcb709d7f4ba7d697ea80c531653e.png",
-                  "smallUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/2af7b6dd2cae51b5d11f9f5521554925.png",
-                  "thumbnailUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/15370c239f2cd07c48512207ec678a21.png",
-                  "twitterUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/7556d6b345e2756ce7befc2990bfb94c.png"
-                },
-                "role": "customer",
-                "slug": "theworshipinitiative-ee9baccc-c69d-4000-b1f6-41c0f7e6f5d3",
-                "songwriter": false,
-                "spotify": "https://open.spotify.com/artist/1bMkQIx4MpNHLxoylvipdQ?si=Jtkl1MA7RWCdVNI_qbPcQg",
-                "standingDifference": null,
-                "twitter": "https://twitter.com/wrshpinitiative",
-                "username": "TheWorshipInitiative",
-                "uuid": "ee9baccc-c69d-4000-b1f6-41c0f7e6f5d3",
-                "website": "https://theworshipinitiative.com",
-                "youtube": "https://www.youtube.com/channel/UCOYifVjQCutgpfP0lGTwbsw"
-              },
-              {
-                "__META__": {
-                  "fields": [
-                    "uuid",
-                    "email",
-                    "username",
-                    "name",
-                    "role",
-                    "admin",
-                    "website",
-                    "about",
-                    "slug",
-                    "profilePicture",
-                    "headerImage",
-                    "followed",
-                    "artist",
-                    "songwriter",
-                    "commissionUser",
-                    "invited",
-                    "facebook",
-                    "instagram",
-                    "itunes",
-                    "spotify",
-                    "twitter",
-                    "youtube",
-                    "primeSubscriptionProductType",
-                    "currentStanding",
-                    "standingDifference",
-                    "staffRole",
-                    "church",
-                    "location",
-                    "commissionAccountsCount",
-                    "emailDeliveryFailuresCount",
-                    "connectedToCcliAccount",
-                    "ccliIntegrationRejectedAt",
-                    "worshipToolsUserEmail",
-                    "notifyWhenLowCredits",
-                    "notifyOnCreditBundlePurchase",
-                    "upgradableMultitracks",
-                    "creditBalance",
-                    "storageUsage",
-                    "storageUsageLimit",
-                    "storageUsageWarningOffset"
-                  ],
-                  "id": "509535",
-                  "jsonapiMeta": {
-                    "albumsCount": 25,
-                    "compositionsCount": 227,
-                    "followedCount": 0,
-                    "followersCount": 8,
-                    "multitracksCount": 44,
-                    "patchBundlesCount": 0,
-                    "patchesCount": 0,
-                    "songsCount": 69
-                  },
-                  "jsonapiPersisted": true,
-                  "jsonapiRefLinks": {},
-                  "jsonapiRefMeta": {
-                    "userAccount": {
-                      "included": false
-                    }
-                  },
-                  "refs": {
-                    "billingAddress": {
-                      "model": "addresses",
-                      "type": 0
-                    },
-                    "commissionAccounts": {
-                      "model": "commission_accounts",
-                      "type": 1
-                    },
-                    "followings": {
-                      "model": "users",
-                      "type": 1
-                    },
-                    "loginDetails": {
-                      "model": "login_details",
-                      "type": 0
-                    },
-                    "memberTeams": {
-                      "model": "teams",
-                      "type": 1
-                    },
-                    "multitrackUpload": {
-                      "model": "multitrack_uploads",
-                      "type": 0
-                    },
-                    "payeeAddress": {
-                      "model": "addresses",
-                      "type": 0
-                    },
-                    "personalMultitrack": {
-                      "model": "personal_multitracks",
-                      "type": 0
-                    },
-                    "personalMultitrackUpload": {
-                      "model": "personal_multitrack_uploads",
-                      "type": 0
-                    },
-                    "primeSubscription": {
-                      "model": "subscriptions",
-                      "type": 0
-                    },
-                    "primeSubscriptionProduct": {
-                      "model": "subscription_product",
-                      "type": 0
-                    },
-                    "producerRequest": {
-                      "model": "producer_requests",
-                      "type": 0
-                    },
-                    "producerUpload": {
-                      "model": "producer_uploads",
-                      "type": 0
-                    },
-                    "shippingAddress": {
-                      "model": "addresses",
-                      "type": 0
-                    },
-                    "team": {
-                      "model": "teams",
-                      "type": 0
-                    },
-                    "userAccount": {
-                      "model": "accounts",
-                      "type": 0
-                    }
-                  },
-                  "type": "users"
-                },
-                "about": "",
-                "admin": false,
-                "artist": true,
-                "commissionAccounts": [],
-                "commissionUser": false,
-                "currentStanding": null,
-                "email": null,
-                "facebook": "https://www.facebook.com/matthewwest",
-                "followed": null,
-                "followings": [],
-                "headerImage": {
-                  "heroUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/public/acab2de0dd7e3cb2f549d988c18e063e.jpg",
-                  "largeUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/public/836d0c057081392ed79c260030b53cc2.jpg",
-                  "originalUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/public/2ccdd1079f43360b9024d7ece7a3f02f.jpg",
-                  "smallUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/public/d85c4087c5c419c32b67c3c20fb30405.jpg"
-                },
-                "instagram": "https://www.instagram.com/matthewjwest/",
-                "invited": false,
-                "itunes": "https://itunes.apple.com/us/artist/matthew-west/3847175?ign-gact=3&ls=1",
-                "memberTeams": [],
-                "name": "Matthew West",
-                "primeSubscriptionProductType": "free",
-                "profilePicture": {
-                  "facebookUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/9447931f61ebc4c1e1935f7f329bc5f9.jpg",
-                  "largeUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/8441c620a10c4ac47a6df2b364a96d50.jpg",
-                  "mediumUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/1459797324637ced309ca055b5c0b46a.jpg",
-                  "originalUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/860b5c11394e970f359f2ee9490ca95f.jpg",
-                  "preloaderUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/b28d2132843d789354be85dcf9183ea9.jpg",
-                  "smallUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/c35d9c2378243827affb7352c073d2f8.jpg",
-                  "thumbnailUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/7eadc4c5f7db871a84994e3b8042ecf1.jpg",
-                  "twitterUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/75b337cd036895cec91ce62f2f76168e.jpg"
-                },
-                "role": null,
-                "slug": "matthew_west---artist-181d15ea-09eb-4434-8ccd-06f2bc349fb4",
-                "songwriter": true,
-                "spotify": "https://open.spotify.com/artist/6e8OTLDQpaz1Tl2GEaxsNj?autoplay=true&v=A",
-                "standingDifference": null,
-                "twitter": "https://twitter.com/matthew_west",
-                "username": "matthew_west---artist",
-                "uuid": "181d15ea-09eb-4434-8ccd-06f2bc349fb4",
-                "website": "http://matthewwest.com/",
-                "youtube": "https://www.youtube.com/channel/UCs7x1ETqOho69bBQqHCJx7A"
-              },
-              {
-                "__META__": {
-                  "fields": [
-                    "uuid",
-                    "email",
-                    "username",
-                    "name",
-                    "role",
-                    "admin",
-                    "website",
-                    "about",
-                    "slug",
-                    "profilePicture",
-                    "headerImage",
-                    "followed",
-                    "artist",
-                    "songwriter",
-                    "commissionUser",
-                    "invited",
-                    "facebook",
-                    "instagram",
-                    "itunes",
-                    "spotify",
-                    "twitter",
-                    "youtube",
-                    "primeSubscriptionProductType",
-                    "currentStanding",
-                    "standingDifference",
-                    "staffRole",
-                    "church",
-                    "location",
-                    "commissionAccountsCount",
-                    "emailDeliveryFailuresCount",
-                    "connectedToCcliAccount",
-                    "ccliIntegrationRejectedAt",
-                    "worshipToolsUserEmail",
-                    "notifyWhenLowCredits",
-                    "notifyOnCreditBundlePurchase",
-                    "upgradableMultitracks",
-                    "creditBalance",
-                    "storageUsage",
-                    "storageUsageLimit",
-                    "storageUsageWarningOffset"
-                  ],
-                  "id": "654219",
-                  "jsonapiMeta": {
-                    "albumsCount": 6,
-                    "compositionsCount": 0,
-                    "followedCount": 2,
-                    "followersCount": 23,
-                    "multitracksCount": 109,
-                    "patchBundlesCount": 0,
-                    "patchesCount": 0,
-                    "songsCount": 109
-                  },
-                  "jsonapiPersisted": true,
-                  "jsonapiRefLinks": {},
-                  "jsonapiRefMeta": {
-                    "userAccount": {
-                      "included": false
-                    }
-                  },
-                  "refs": {
-                    "billingAddress": {
-                      "model": "addresses",
-                      "type": 0
-                    },
-                    "commissionAccounts": {
-                      "model": "commission_accounts",
-                      "type": 1
-                    },
-                    "followings": {
-                      "model": "users",
-                      "type": 1
-                    },
-                    "loginDetails": {
-                      "model": "login_details",
-                      "type": 0
-                    },
-                    "memberTeams": {
-                      "model": "teams",
-                      "type": 1
-                    },
-                    "multitrackUpload": {
-                      "model": "multitrack_uploads",
-                      "type": 0
-                    },
-                    "payeeAddress": {
-                      "model": "addresses",
-                      "type": 0
-                    },
-                    "personalMultitrack": {
-                      "model": "personal_multitracks",
-                      "type": 0
-                    },
-                    "personalMultitrackUpload": {
-                      "model": "personal_multitrack_uploads",
-                      "type": 0
-                    },
-                    "primeSubscription": {
-                      "model": "subscriptions",
-                      "type": 0
-                    },
-                    "primeSubscriptionProduct": {
-                      "model": "subscription_product",
-                      "type": 0
-                    },
-                    "producerRequest": {
-                      "model": "producer_requests",
-                      "type": 0
-                    },
-                    "producerUpload": {
-                      "model": "producer_uploads",
-                      "type": 0
-                    },
-                    "shippingAddress": {
-                      "model": "addresses",
-                      "type": 0
-                    },
-                    "team": {
-                      "model": "teams",
-                      "type": 0
-                    },
-                    "userAccount": {
-                      "model": "accounts",
-                      "type": 0
-                    }
-                  },
-                  "type": "users"
-                },
-                "about": "The Worship Portal provides resources and encouragement to worship leaders and teams across the world. Our tracks are used anywhere from small house churches with no worship team all the way up to The Potter\u2019s House with TD Jakes! We offer our tracks in all 12 keys, as lyric videos, multitracks, and alongside other great resources such as pads and videos here on the YouTube Channel.",
-                "admin": false,
-                "artist": true,
-                "commissionAccounts": [],
-                "commissionUser": false,
-                "currentStanding": null,
-                "email": "jon@theworshipportal.com",
-                "facebook": "",
-                "followed": null,
-                "followings": [],
-                "headerImage": null,
-                "instagram": "https://www.instagram.com/TheWorshipPortal",
-                "invited": false,
-                "itunes": "https://music.apple.com/us/artist/worship-portal/1467023394",
-                "memberTeams": [],
-                "name": "The Worship Portal",
-                "primeSubscriptionProductType": "free",
-                "profilePicture": {
-                  "facebookUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/ad623c8b8bb7c4c99e9ac14e63671c43.png",
-                  "largeUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/b3a8509c4b7f264add0f812dfa092137.png",
-                  "mediumUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/e2d248e1cdaa681529dacfbe5c1a7564.png",
-                  "originalUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/5c13207fc06cef2dcd6d61be637c9079.png",
-                  "preloaderUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/cd9128b408b1db8804dd2f555de03c3f.png",
-                  "smallUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/6032b160bb000b3b95fc4d1ce0ddf370.png",
-                  "thumbnailUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/97c1d9b35ac2e2579a5780cb96cbbeb4.png",
-                  "twitterUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/3c19aa927da2851ab7b21bf9501c4684.png"
-                },
-                "role": "customer",
-                "slug": "theworshipportal-ac7e4fdb-9bb4-48dd-be25-3b4ae31cb677",
-                "songwriter": false,
-                "spotify": "https://open.spotify.com/artist/2BetZBR8p361ds2CsQUbbM?si=9gJw3O2VSV6NsYqpJ0gj4A",
-                "standingDifference": null,
-                "twitter": "https://www.youtube.com/Worship_Portal",
-                "username": "theworshipportal",
-                "uuid": "ac7e4fdb-9bb4-48dd-be25-3b4ae31cb677",
-                "website": "https://www.theworshipportal.com",
-                "youtube": "https://www.youtube.com/TheWorshipPortal"
-              },
-              {
-                "__META__": {
-                  "fields": [
-                    "uuid",
-                    "email",
-                    "username",
-                    "name",
-                    "role",
-                    "admin",
-                    "website",
-                    "about",
-                    "slug",
-                    "profilePicture",
-                    "headerImage",
-                    "followed",
-                    "artist",
-                    "songwriter",
-                    "commissionUser",
-                    "invited",
-                    "facebook",
-                    "instagram",
-                    "itunes",
-                    "spotify",
-                    "twitter",
-                    "youtube",
-                    "primeSubscriptionProductType",
-                    "currentStanding",
-                    "standingDifference",
-                    "staffRole",
-                    "church",
-                    "location",
-                    "commissionAccountsCount",
-                    "emailDeliveryFailuresCount",
-                    "connectedToCcliAccount",
-                    "ccliIntegrationRejectedAt",
-                    "worshipToolsUserEmail",
-                    "notifyWhenLowCredits",
-                    "notifyOnCreditBundlePurchase",
-                    "upgradableMultitracks",
-                    "creditBalance",
-                    "storageUsage",
-                    "storageUsageLimit",
-                    "storageUsageWarningOffset"
-                  ],
-                  "id": "593161",
-                  "jsonapiMeta": {
-                    "albumsCount": 29,
-                    "compositionsCount": 0,
-                    "followedCount": 0,
-                    "followersCount": 62,
-                    "multitracksCount": 219,
-                    "patchBundlesCount": 0,
-                    "patchesCount": 0,
-                    "songsCount": 229
-                  },
-                  "jsonapiPersisted": true,
-                  "jsonapiRefLinks": {},
-                  "jsonapiRefMeta": {
-                    "userAccount": {
-                      "included": false
-                    }
-                  },
-                  "refs": {
-                    "billingAddress": {
-                      "model": "addresses",
-                      "type": 0
-                    },
-                    "commissionAccounts": {
-                      "model": "commission_accounts",
-                      "type": 1
-                    },
-                    "followings": {
-                      "model": "users",
-                      "type": 1
-                    },
-                    "loginDetails": {
-                      "model": "login_details",
-                      "type": 0
-                    },
-                    "memberTeams": {
-                      "model": "teams",
-                      "type": 1
-                    },
-                    "multitrackUpload": {
-                      "model": "multitrack_uploads",
-                      "type": 0
-                    },
-                    "payeeAddress": {
-                      "model": "addresses",
-                      "type": 0
-                    },
-                    "personalMultitrack": {
-                      "model": "personal_multitracks",
-                      "type": 0
-                    },
-                    "personalMultitrackUpload": {
-                      "model": "personal_multitrack_uploads",
-                      "type": 0
-                    },
-                    "primeSubscription": {
-                      "model": "subscriptions",
-                      "type": 0
-                    },
-                    "primeSubscriptionProduct": {
-                      "model": "subscription_product",
-                      "type": 0
-                    },
-                    "producerRequest": {
-                      "model": "producer_requests",
-                      "type": 0
-                    },
-                    "producerUpload": {
-                      "model": "producer_uploads",
-                      "type": 0
-                    },
-                    "shippingAddress": {
-                      "model": "addresses",
-                      "type": 0
-                    },
-                    "team": {
-                      "model": "teams",
-                      "type": 0
-                    },
-                    "userAccount": {
-                      "model": "accounts",
-                      "type": 0
-                    }
-                  },
-                  "type": "users"
-                },
-                "about": "We provide congregation friendly multitracks and other inspirational resources for churches of all sizes.",
-                "admin": false,
-                "artist": true,
-                "commissionAccounts": [],
-                "commissionUser": false,
-                "currentStanding": null,
-                "email": "movationproductions@gmail.com",
-                "facebook": "",
-                "followed": null,
-                "followings": [],
-                "headerImage": null,
-                "instagram": "",
-                "invited": false,
-                "itunes": "https://music.apple.com/gb/artist/the-worship-zone/1394738204",
-                "memberTeams": [],
-                "name": "The Worship Zone",
-                "primeSubscriptionProductType": "free",
-                "profilePicture": {
-                  "facebookUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/fbce301c1d1d374c7a2bcea27a8af07b.jpeg",
-                  "largeUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/76b064dcf308d9bdccde7d244f06a66c.jpeg",
-                  "mediumUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/fe3f0b6ee0f372295248e55e4bcb4190.jpeg",
-                  "originalUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/4136eeefcd08093b7dd784e6a7470972.jpeg",
-                  "preloaderUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/a231bf3a92b3b6ade90e278832421552.jpeg",
-                  "smallUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/262613642cdc334804145806a70d24f5.jpeg",
-                  "thumbnailUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/300a3b089f91f014d3e8afac6c78fd9c.jpeg",
-                  "twitterUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/144aa286f732691ccec27bc37a37f8a1.jpeg"
-                },
-                "role": "customer",
-                "slug": "multitracksforworship-6a2044dc-0202-4e47-89f6-a752cac4012b",
-                "songwriter": false,
-                "spotify": "https://open.spotify.com/artist/6FXGx2DE5KZjQNCGdw4FJE?si=gZB37YQhS5KVsMPfy08cUQ",
-                "standingDifference": null,
-                "twitter": "",
-                "username": "MultiTracksForWorship",
-                "uuid": "6a2044dc-0202-4e47-89f6-a752cac4012b",
-                "website": "https://www.theworshipzone.com",
-                "youtube": "https://www.youtube.com/@WorshipLyricVideosOfficial"
-              },
-              {
-                "__META__": {
-                  "fields": [
-                    "uuid",
-                    "email",
-                    "username",
-                    "name",
-                    "role",
-                    "admin",
-                    "website",
-                    "about",
-                    "slug",
-                    "profilePicture",
-                    "headerImage",
-                    "followed",
-                    "artist",
-                    "songwriter",
-                    "commissionUser",
-                    "invited",
-                    "facebook",
-                    "instagram",
-                    "itunes",
-                    "spotify",
-                    "twitter",
-                    "youtube",
-                    "primeSubscriptionProductType",
-                    "currentStanding",
-                    "standingDifference",
-                    "staffRole",
-                    "church",
-                    "location",
-                    "commissionAccountsCount",
-                    "emailDeliveryFailuresCount",
-                    "connectedToCcliAccount",
-                    "ccliIntegrationRejectedAt",
-                    "worshipToolsUserEmail",
-                    "notifyWhenLowCredits",
-                    "notifyOnCreditBundlePurchase",
-                    "upgradableMultitracks",
-                    "creditBalance",
-                    "storageUsage",
-                    "storageUsageLimit",
-                    "storageUsageWarningOffset"
-                  ],
-                  "id": "510059",
-                  "jsonapiMeta": {
-                    "albumsCount": 19,
-                    "compositionsCount": 0,
-                    "followedCount": 0,
-                    "followersCount": 9,
-                    "multitracksCount": 26,
-                    "patchBundlesCount": 0,
-                    "patchesCount": 0,
-                    "songsCount": 86
-                  },
-                  "jsonapiPersisted": true,
-                  "jsonapiRefLinks": {},
-                  "jsonapiRefMeta": {
-                    "userAccount": {
-                      "included": false
-                    }
-                  },
-                  "refs": {
-                    "billingAddress": {
-                      "model": "addresses",
-                      "type": 0
-                    },
-                    "commissionAccounts": {
-                      "model": "commission_accounts",
-                      "type": 1
-                    },
-                    "followings": {
-                      "model": "users",
-                      "type": 1
-                    },
-                    "loginDetails": {
-                      "model": "login_details",
-                      "type": 0
-                    },
-                    "memberTeams": {
-                      "model": "teams",
-                      "type": 1
-                    },
-                    "multitrackUpload": {
-                      "model": "multitrack_uploads",
-                      "type": 0
-                    },
-                    "payeeAddress": {
-                      "model": "addresses",
-                      "type": 0
-                    },
-                    "personalMultitrack": {
-                      "model": "personal_multitracks",
-                      "type": 0
-                    },
-                    "personalMultitrackUpload": {
-                      "model": "personal_multitrack_uploads",
-                      "type": 0
-                    },
-                    "primeSubscription": {
-                      "model": "subscriptions",
-                      "type": 0
-                    },
-                    "primeSubscriptionProduct": {
-                      "model": "subscription_product",
-                      "type": 0
-                    },
-                    "producerRequest": {
-                      "model": "producer_requests",
-                      "type": 0
-                    },
-                    "producerUpload": {
-                      "model": "producer_uploads",
-                      "type": 0
-                    },
-                    "shippingAddress": {
-                      "model": "addresses",
-                      "type": 0
-                    },
-                    "team": {
-                      "model": "teams",
-                      "type": 0
-                    },
-                    "userAccount": {
-                      "model": "accounts",
-                      "type": 0
-                    }
-                  },
-                  "type": "users"
-                },
-                "about": "",
-                "admin": false,
-                "artist": true,
-                "commissionAccounts": [],
-                "commissionUser": false,
-                "currentStanding": null,
-                "email": null,
-                "facebook": "https://www.facebook.com/maranathamusicofficial/",
-                "followed": null,
-                "followings": [],
-                "headerImage": null,
-                "instagram": "https://www.instagram.com/maranatha_music/",
-                "invited": false,
-                "itunes": "https://itunes.apple.com/us/artist/maranatha-music/220299719",
-                "memberTeams": [],
-                "name": "Maranatha! Music",
-                "primeSubscriptionProductType": "free",
-                "profilePicture": {
-                  "facebookUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/e2c77e10ea99c964a040332a4fca7ac2.jpg",
-                  "largeUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/689fd2d030955e1d54e8d8830d647381.jpg",
-                  "mediumUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/abee4626156b56aa593df990257454d3.jpg",
-                  "originalUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/51c1778f0f8a7607edbe79c6fc109b62.jpg",
-                  "preloaderUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/c67a76d76d6f19f3565474ffd6ed81bd.jpg",
-                  "smallUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/337219197e047a26a7f0b277d629bb32.jpg",
-                  "thumbnailUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/8dc51c46615fe6683acd8d002d96648a.jpg",
-                  "twitterUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/727486ef0a8c1c3e2e5f7d98024795c5.jpg"
-                },
-                "role": null,
-                "slug": "maranatha!_music---artist-fdf3a063-1f7a-4565-8395-867516fa364d",
-                "songwriter": false,
-                "spotify": "https://open.spotify.com/artist/67OFzndMlzj7cDF2BqnwYe?autoplay=true&v=A",
-                "standingDifference": null,
-                "twitter": "https://twitter.com/maranathamusic?lang=en",
-                "username": "maranatha!_music---artist",
-                "uuid": "fdf3a063-1f7a-4565-8395-867516fa364d",
-                "website": "https://www.maranathamusic.com/",
-                "youtube": "https://www.youtube.com/channel/UC_0S4QJ0sVS_HEuBYPSdJJw?pbjreload=10"
-              },
-              {
-                "__META__": {
-                  "fields": [
-                    "title",
-                    "artwork",
-                    "songSelectLink",
-                    "youtubeLink",
-                    "chordChartLink",
-                    "albumItunesLink",
-                    "albumSpotifyLink",
-                    "ccliNumber",
-                    "publishedAt",
-                    "approved",
+                    "mp3Sample",
+                    "bpm",
+                    "isrcCode",
+                    "key",
+                    "multitrackType",
+                    "timeSignature",
+                    "waveform",
+                    "sampleStart",
+                    "sampleDuration",
                     "duration",
-                    "slug",
-                    "masterMultitracksCount",
-                    "premiumMultitracksCount",
-                    "communityMultitracksCount",
-                    "enhancementMultitracksCount",
-                    "patchesCount",
-                    "publishingInfo",
-                    "purchaseCounter",
-                    "liteMultitracksCount",
-                    "createdAt",
-                    "updatedAt"
-                  ],
-                  "id": "25957",
-                  "jsonapiPersisted": true,
-                  "jsonapiRefLinks": {},
-                  "jsonapiRefMeta": {
-                    "album": {
-                      "included": false
-                    },
-                    "songwriters": {
-                      "included": false
-                    }
-                  },
-                  "refs": {
-                    "album": {
-                      "model": "albums",
-                      "type": 0
-                    },
-                    "artist": {
-                      "model": "users",
-                      "type": 0
-                    },
-                    "multitracks": {
-                      "model": "multitracks",
-                      "type": 1
-                    },
-                    "songwriters": {
-                      "model": "users",
-                      "type": 1
-                    }
-                  },
-                  "type": "songs"
-                },
-                "albumItunesLink": "https://music.apple.com/us/album/goodbye-yesterday-feat-travis-warren-grace-tanner-single/1823215085",
-                "albumSpotifyLink": "https://open.spotify.com/track/5FebIDWhVhxxT3zVG5DlmY?si=f952b385d9574a01",
-                "approved": true,
-                "artist": "74879",
-                "artwork": {
-                  "facebookUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/8af829ed64c39e3ff3a06e373c3850b0.jpg",
-                  "largeUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/1f320813fc0dc379ff92b0c2e9564439.jpg",
-                  "mediumUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/1d1f4a2b1db3484578382449db7d4b08.jpg",
-                  "originalUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/60208364fa88fd847628a7bada17d406.jpg",
-                  "preloaderUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/a41e99e84c2e50dfe1550330da47a520.jpg",
-                  "smallUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/674a826aa49f89cc86367eecde718212.jpg",
-                  "thumbnailUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/91bf633cbe9279553b9e7d20ff26d9e4.jpg",
-                  "twitterUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/fc0c7e67ab3608629c09ac69bc236c9c.jpg"
-                },
-                "ccliNumber": "7231931",
-                "chordChartLink": "",
-                "communityMultitracksCount": 0,
-                "createdAt": "2025-08-04T13:18:42.919-05:00",
-                "duration": "-",
-                "enhancementMultitracksCount": 0,
-                "liteMultitracksCount": 0,
-                "masterMultitracksCount": 1,
-                "multitracks": [],
-                "patchesCount": 0,
-                "premiumMultitracksCount": 0,
-                "publishedAt": "2025-08-08T07:41:23.649-05:00",
-                "publishingInfo": "\u00a9 2024 Elevation Worship Publishing2 (ASCAP) / Original Wong Publishing (BMI) / Bell Music Publishing (BMI) / Music by Elevation Worship Publishing (BMI) (admin at EssentialMusicPublishing.com) / Three Tulips\r\nDVOUT Music Songs (adm at DVOUT). All rights reserved. Used by permission.",
-                "purchaseCounter": 6,
-                "slug": "goodbye-yesterday-by-the-worship-initiative-25957",
-                "songSelectLink": "https://songselect.ccli.com/songs/7231931/goodbye-yesterday",
-                "songwriters": [],
-                "title": "Goodbye Yesterday",
-                "updatedAt": "2025-08-08T07:41:23.649-05:00",
-                "youtubeLink": "https://www.youtube.com/watch?v=AiVULcPe8Lw&list=RDAiVULcPe8Lw&start_radio=1"
-              },
-              {
-                "__META__": {
-                  "fields": [
-                    "title",
-                    "artwork",
-                    "songSelectLink",
-                    "youtubeLink",
-                    "chordChartLink",
-                    "albumItunesLink",
-                    "albumSpotifyLink",
-                    "ccliNumber",
+                    "primeOnlyPrice",
+                    "chordChartPrice",
                     "publishedAt",
-                    "approved",
-                    "duration",
-                    "slug",
-                    "masterMultitracksCount",
-                    "premiumMultitracksCount",
-                    "communityMultitracksCount",
-                    "enhancementMultitracksCount",
-                    "patchesCount",
-                    "publishingInfo",
-                    "purchaseCounter",
-                    "liteMultitracksCount",
                     "createdAt",
-                    "updatedAt"
+                    "updatedAt",
+                    "clickCounter",
+                    "purchaseCounter",
+                    "sectionMarkersPresent",
+                    "highlighted",
+                    "filesAccessible"
                   ],
-                  "id": "23183",
+                  "id": "29491",
+                  "jsonapiLinks": {
+                    "chordChartPdf": "/downloads/multitracks/29491/chord_chart_pdf",
+                    "chordChartPreview": "/downloads/multitracks/29491/chord_chart_preview"
+                  },
+                  "jsonapiMeta": {
+                    "likesCount": 23
+                  },
                   "jsonapiPersisted": true,
                   "jsonapiRefLinks": {},
                   "jsonapiRefMeta": {
-                    "album": {
+                    "producerUpload": {
                       "included": false
                     },
-                    "songwriters": {
+                    "product": {
+                      "included": false
+                    },
+                    "productVariants": {
+                      "included": false
+                    },
+                    "tracks": {
                       "included": false
                     }
                   },
                   "refs": {
-                    "album": {
-                      "model": "albums",
-                      "type": 0
-                    },
-                    "artist": {
-                      "model": "users",
-                      "type": 0
-                    },
-                    "multitracks": {
-                      "model": "multitracks",
+                    "players": {
+                      "model": "player",
                       "type": 1
                     },
-                    "songwriters": {
-                      "model": "users",
-                      "type": 1
-                    }
-                  },
-                  "type": "songs"
-                },
-                "albumItunesLink": "https://music.apple.com/us/album/dont-stop-praying-single/1716949675",
-                "albumSpotifyLink": "https://open.spotify.com/album/1nV08vXokWpBYEkd1Mjdmz?si=Z7WvuIlrTWeS6H8pyiW8tQ",
-                "approved": true,
-                "artist": "509535",
-                "artwork": {
-                  "facebookUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/b945175be0cdf0df2f2a297cc68dd655.jpg",
-                  "largeUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/76fe4c39a443b03e7ff8507086d3e9f4.jpg",
-                  "mediumUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/c9537d938bc41b1c6048fa97a334084f.jpg",
-                  "originalUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/ad4983eaa0c8028de9dfbaa6262670e2.jpg",
-                  "preloaderUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/f6167c046d409dfe6c2b4d92ec6781b7.jpg",
-                  "smallUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/11a5ca62782f66b8235a2cc0ccd66b53.jpg",
-                  "thumbnailUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/cdeea956faa443aaf236db5f326fe818.jpg",
-                  "twitterUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/37da06e2bd2c0daa1887225cf0c928e1.jpg"
-                },
-                "ccliNumber": "7236713",
-                "chordChartLink": "https://www.praisecharts.com/songs/details/85329/goodbye-yesterday-sheet-music/chords?XID=_loopcommunity",
-                "communityMultitracksCount": 0,
-                "createdAt": "2024-10-03T13:07:04.951-05:00",
-                "duration": "-",
-                "enhancementMultitracksCount": 0,
-                "liteMultitracksCount": 0,
-                "masterMultitracksCount": 1,
-                "multitracks": [],
-                "patchesCount": 0,
-                "premiumMultitracksCount": 0,
-                "publishedAt": "2024-10-09T09:59:25.316-05:00",
-                "publishingInfo": "\u00a9 Story House IV Music (ASCAP) (admin at EssentialMusicPublishing.com) / Combustion Five/Pruis Not Prius/Story House West Wing (ASCAP) (adm by Me Gusta Music). All rights reserved. Used by permission.",
-                "purchaseCounter": 0,
-                "slug": "goodbye-yesterday-by-matthew-west-23183",
-                "songSelectLink": "https://songselect.ccli.com/songs/7236713/goodbye-yesterday",
-                "songwriters": [],
-                "title": "Goodbye Yesterday",
-                "updatedAt": "2024-10-23T13:50:06.114-05:00",
-                "youtubeLink": "https://www.youtube.com/watch?v=RyTq_5_XvXs"
-              },
-              {
-                "__META__": {
-                  "fields": [
-                    "title",
-                    "artwork",
-                    "songSelectLink",
-                    "youtubeLink",
-                    "chordChartLink",
-                    "albumItunesLink",
-                    "albumSpotifyLink",
-                    "ccliNumber",
-                    "publishedAt",
-                    "approved",
-                    "duration",
-                    "slug",
-                    "masterMultitracksCount",
-                    "premiumMultitracksCount",
-                    "communityMultitracksCount",
-                    "enhancementMultitracksCount",
-                    "patchesCount",
-                    "publishingInfo",
-                    "purchaseCounter",
-                    "liteMultitracksCount",
-                    "createdAt",
-                    "updatedAt"
-                  ],
-                  "id": "23463",
-                  "jsonapiPersisted": true,
-                  "jsonapiRefLinks": {},
-                  "jsonapiRefMeta": {
-                    "album": {
-                      "included": false
-                    },
-                    "songwriters": {
-                      "included": false
-                    }
-                  },
-                  "refs": {
-                    "album": {
-                      "model": "albums",
-                      "type": 0
-                    },
-                    "artist": {
+                    "producer": {
                       "model": "users",
                       "type": 0
                     },
-                    "multitracks": {
-                      "model": "multitracks",
+                    "product": {
+                      "model": "products",
+                      "type": 0
+                    },
+                    "productVariants": {
+                      "model": "product_variants",
                       "type": 1
                     },
-                    "songwriters": {
-                      "model": "users",
+                    "song": {
+                      "model": "songs",
+                      "type": 0
+                    },
+                    "tracks": {
+                      "model": "tracks",
                       "type": 1
                     }
                   },
-                  "type": "songs"
+                  "type": "multitracks"
                 },
-                "albumItunesLink": null,
-                "albumSpotifyLink": null,
-                "approved": true,
-                "artist": "654219",
-                "artwork": {
-                  "facebookUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/311c4cea361ca13523c100d774767e4c.png",
-                  "largeUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/07bed29d1993df3cfb0635ee9a67d83f.png",
-                  "mediumUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/a23731609f9e69fbdbd89a3b94079736.png",
-                  "originalUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/7f851b672cca05a65410c8ff08113cea.png",
-                  "preloaderUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/de83fc6be3179878587571f283e7f0db.png",
-                  "smallUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/f3e3bfd22cb86dfb95d53e85ff9bb171.png",
-                  "thumbnailUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/2de0d4ced764de2fd846feac278df92b.png",
-                  "twitterUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/70fa4304461d08c8ba299516b982e558.png"
+                "bpm": 150,
+                "chordChartPrice": "$1.99",
+                "clickCounter": 72926,
+                "createdAt": "2024-05-02T13:17:28.805-05:00",
+                "duration": "296.05",
+                "filesAccessible": true,
+                "highlighted": false,
+                "isrcCode": "US-PJT-24-00006",
+                "key": "a_flat",
+                "mp3Sample": {
+                  "filename": "SAMPLE.mp3",
+                  "size": 4736731,
+                  "url": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/multitracks//fd10d90e629f056ed082604d75d94a08.mp3"
                 },
-                "ccliNumber": "7231931",
-                "chordChartLink": "",
-                "communityMultitracksCount": 1,
-                "createdAt": "2024-10-22T16:21:07.841-05:00",
-                "duration": "-",
-                "enhancementMultitracksCount": 0,
-                "liteMultitracksCount": 0,
-                "masterMultitracksCount": 0,
-                "multitracks": [],
-                "patchesCount": 0,
-                "premiumMultitracksCount": 0,
-                "publishedAt": "2024-10-22T16:21:07.840-05:00",
-                "publishingInfo": "\u00a9 Elevation Worship Publishing2 (ASCAP) / Original Wong Publishing (BMI) / Bell Music Publishing (BMI) (admin at EssentialMusicPublishing.com) / Three Tulips/DVout Music Songs (ASCAP) (adm by DVout). All rights reserved. Used by permission.",
-                "purchaseCounter": 5,
-                "slug": "goodbye-yesterday-by-the-worship-portal-23463",
-                "songSelectLink": "https://songselect.ccli.com/songs/7231931/goodbye-yesterday",
-                "songwriters": [],
-                "title": "Goodbye Yesterday",
-                "updatedAt": "2025-05-06T01:32:42.661-05:00",
-                "youtubeLink": ""
-              },
-              {
-                "__META__": {
-                  "fields": [
-                    "title",
-                    "artwork",
-                    "songSelectLink",
-                    "youtubeLink",
-                    "chordChartLink",
-                    "albumItunesLink",
-                    "albumSpotifyLink",
-                    "ccliNumber",
-                    "publishedAt",
-                    "approved",
-                    "duration",
-                    "slug",
-                    "masterMultitracksCount",
-                    "premiumMultitracksCount",
-                    "communityMultitracksCount",
-                    "enhancementMultitracksCount",
-                    "patchesCount",
-                    "publishingInfo",
-                    "purchaseCounter",
-                    "liteMultitracksCount",
-                    "createdAt",
-                    "updatedAt"
-                  ],
-                  "id": "25042",
-                  "jsonapiPersisted": true,
-                  "jsonapiRefLinks": {},
-                  "jsonapiRefMeta": {
-                    "album": {
-                      "included": false
-                    },
-                    "songwriters": {
-                      "included": false
-                    }
-                  },
-                  "refs": {
-                    "album": {
-                      "model": "albums",
-                      "type": 0
-                    },
-                    "artist": {
-                      "model": "users",
-                      "type": 0
-                    },
-                    "multitracks": {
-                      "model": "multitracks",
-                      "type": 1
-                    },
-                    "songwriters": {
-                      "model": "users",
-                      "type": 1
-                    }
-                  },
-                  "type": "songs"
-                },
-                "albumItunesLink": "https://music.apple.com/us/album/the-worship-zone-28/1785967050",
-                "albumSpotifyLink": "https://open.spotify.com/album/3BwoNsYWsR3iVbltPaKRx1?si=lZcFDjIBTQ6FEcZcG8zC7A",
-                "approved": true,
-                "artist": "593161",
-                "artwork": {
-                  "facebookUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/2adad5376b7268bb0591f0ccf2ecea8b.jpg",
-                  "largeUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/be244b9f509998cda99c3e7e060685d9.jpg",
-                  "mediumUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/f07e562f07c14ad915c87bbb06034d03.jpg",
-                  "originalUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/19d86df17d7953d672200e8ee0a3761d.jpg",
-                  "preloaderUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/16244d8bd9c2c43e0e216cfb9a79945c.jpg",
-                  "smallUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/f81224f2a81b88fdebdea0b9980f5c8c.jpg",
-                  "thumbnailUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/9e2601bc82e5a43442dedc07915dbdae.jpg",
-                  "twitterUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/d741c30836c3907917db490c4c178d70.jpg"
-                },
-                "ccliNumber": "7231931",
-                "chordChartLink": "",
-                "communityMultitracksCount": 1,
-                "createdAt": "2025-05-01T13:35:56.759-05:00",
-                "duration": "-",
-                "enhancementMultitracksCount": 0,
-                "liteMultitracksCount": 0,
-                "masterMultitracksCount": 0,
-                "multitracks": [],
-                "patchesCount": 0,
-                "premiumMultitracksCount": 0,
-                "publishedAt": "2025-05-01T13:35:56.759-05:00",
-                "publishingInfo": "\u00a9 Elevation Worship Publishing2 (ASCAP) / Original Wong Publishing (BMI) / Bell Music Publishing (BMI) (admin at EssentialMusicPublishing.com) / Three Tulips/DVout Music Songs (ASCAP) (adm by DVout). All rights reserved. Used by permission.",
-                "purchaseCounter": 1,
-                "slug": "goodbye-yesterday-by-the-worship-zone-25042",
-                "songSelectLink": "https://songselect.ccli.com/songs/7231931/goodbye-yesterday",
-                "songwriters": [],
-                "title": "Goodbye Yesterday",
-                "updatedAt": "2025-05-01T13:35:56.759-05:00",
-                "youtubeLink": ""
-              },
-              {
-                "__META__": {
-                  "fields": [
-                    "title",
-                    "artwork",
-                    "songSelectLink",
-                    "youtubeLink",
-                    "chordChartLink",
-                    "albumItunesLink",
-                    "albumSpotifyLink",
-                    "ccliNumber",
-                    "publishedAt",
-                    "approved",
-                    "duration",
-                    "slug",
-                    "masterMultitracksCount",
-                    "premiumMultitracksCount",
-                    "communityMultitracksCount",
-                    "enhancementMultitracksCount",
-                    "patchesCount",
-                    "publishingInfo",
-                    "purchaseCounter",
-                    "liteMultitracksCount",
-                    "createdAt",
-                    "updatedAt"
-                  ],
-                  "id": "26344",
-                  "jsonapiPersisted": true,
-                  "jsonapiRefLinks": {},
-                  "jsonapiRefMeta": {
-                    "album": {
-                      "included": false
-                    },
-                    "songwriters": {
-                      "included": false
-                    }
-                  },
-                  "refs": {
-                    "album": {
-                      "model": "albums",
-                      "type": 0
-                    },
-                    "artist": {
-                      "model": "users",
-                      "type": 0
-                    },
-                    "multitracks": {
-                      "model": "multitracks",
-                      "type": 1
-                    },
-                    "songwriters": {
-                      "model": "users",
-                      "type": 1
-                    }
-                  },
-                  "type": "songs"
-                },
-                "albumItunesLink": "https://music.apple.com/us/album/worship-solutions-volume-six/1833371729",
-                "albumSpotifyLink": "https://open.spotify.com/album/5z8nVl9TvehwSDvSsu8x3c?si=aZX236_xQIeZJllClLSTFw",
-                "approved": true,
-                "artist": "510059",
-                "artwork": {
-                  "facebookUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/be7c98147494aa9b6630192b3b1a17a1.jpg",
-                  "largeUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/31f397f239a04c2870d493d97a4e758d.jpg",
-                  "mediumUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/24c0e8e88416b164988b7f3cd5d5b88d.jpg",
-                  "originalUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/7f5242a0428f595b908df9409236b504.jpg",
-                  "preloaderUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/d12e779d368650792be03b8992d78805.jpg",
-                  "smallUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/8696d3c7ddd544cdd554a6006a6ee985.jpg",
-                  "thumbnailUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/87e4d9156308527fe2c6ecaa49eac767.jpg",
-                  "twitterUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/a143478c9a19cdfd3163fc5421f5470f.jpg"
-                },
-                "ccliNumber": "7231931",
-                "chordChartLink": "",
-                "communityMultitracksCount": 0,
-                "createdAt": "2025-09-08T09:38:29.417-05:00",
-                "duration": "-",
-                "enhancementMultitracksCount": 0,
-                "liteMultitracksCount": 0,
-                "masterMultitracksCount": 1,
-                "multitracks": [],
-                "patchesCount": 0,
-                "premiumMultitracksCount": 0,
-                "publishedAt": "2025-09-15T13:08:32.981-05:00",
-                "publishingInfo": "\u00a9 2024 Elevation Worship Publishing2 (ASCAP) / Original Wong Publishing (BMI) / Bell Music Publishing (BMI) / Music by Elevation Worship Publishing (BMI) (admin at EssentialMusicPublishing.com) / Three Tulips\r\nDVOUT Music Songs (adm at DVOUT). All rights reserved. Used by permission.",
-                "purchaseCounter": 0,
-                "slug": "goodbye-yesterday-by-maranatha!-music-26344",
-                "songSelectLink": "https://songselect.ccli.com/songs/7231931/goodbye-yesterday",
-                "songwriters": [],
-                "title": "Goodbye Yesterday",
-                "updatedAt": "2025-09-15T13:08:32.982-05:00",
-                "youtubeLink": "https://youtu.be/UfyA-8BiCj8?si=5WKZ6PSJD331bYHK"
+                "multitrackType": "master",
+                "players": [],
+                "primeOnlyPrice": "$29.99",
+                "producer": "539406",
+                "productVariants": [],
+                "publishedAt": "2024-05-03T06:47:24.796-05:00",
+                "purchaseCounter": 1893,
+                "sampleDuration": 148,
+                "sampleStart": 59,
+                "sectionMarkersPresent": true,
+                "slug": "goodbye-yesterday-by-elevation-rhythm-29491",
+                "song": "21401",
+                "timeSignature": "4/4",
+                "tracks": [],
+                "updatedAt": "2024-07-30T15:29:08.178-05:00",
+                "waveform": {
+                  "duration": 296.045715,
+                  "left": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0.83,
+                    0.8,
+                    0.81,
+                    0.8,
+                    0.82,
+                    0.81,
+                    0.82,
+                    0.82,
+                    0.8,
+                    0.81,
+                    0.82,
+                    0.83,
+                    0.8,
+                    0.81,
+                    0.81,
+                    0.8,
+                    0.81,
+                    0.81,
+                    0.81,
+                    0.78,
+                    0.82,
+                    0.81,
+                    0.81,
+                    0.81,
+                    0.8,
+                    0.81,
+                    0.82,
+                    0.95,
+                    0.98,
+                    0.89,
+                    0.8,
+                    0.81,
+                    0.82,
+                    0.8,
+                    0.81,
+                    0.8,
+                    0.81,
+                    0.81,
+                    0.82,
+                    0.82,
+                    0.8,
+                    0.8,
+                    0.82,
+                    0.82,
+                    0.81,
+                    0.82,
+                    0.82,
+                    0.83,
+                    0.8,
+                    0.8,
+                    0.82,
+                    0.81,
+                    0.81,
+                    0.79,
+                    0.81,
+                    0.8,
+                    0.8,
+                    0.81,
+                    0.8,
+                    0.83,
+                    0.82,
+                    0.88,
+                    0.95,
+                    0.97,
+                    0.99,
+                    0.87,
+                    0.9,
+                    0.83,
+                    0.85,
+                    0.86,
+                    0.85,
+                    0.85,
+                    0.88,
+                    0.85,
+                    0.89,
+                    0.88,
+                    0.85,
+                    0.89,
+                    0.86,
+                    0.87,
+                    0.89,
+                    0.84,
+                    0.88,
+                    0.89,
+                    0.85,
+                    0.86,
+                    0.86,
+                    0.85,
+                    0.86,
+                    0.84,
+                    0.84,
+                    0.83,
+                    0.87,
+                    0.86,
+                    0.85,
+                    0.86,
+                    0.78,
+                    0.84,
+                    0.97,
+                    1,
+                    0.93,
+                    0.83,
+                    0.85,
+                    0.81,
+                    0.86,
+                    0.85,
+                    0.82,
+                    0.87,
+                    0.88,
+                    0.85,
+                    0.84,
+                    0.89,
+                    0.86,
+                    0.89,
+                    0.87,
+                    0.85,
+                    0.82,
+                    0.84,
+                    0.89,
+                    0.85,
+                    0.87,
+                    0.83,
+                    0.82,
+                    0.84,
+                    0.88,
+                    0.88,
+                    0.81,
+                    0.87,
+                    0.86,
+                    0.85,
+                    0.86,
+                    0.84,
+                    0.82,
+                    0.95,
+                    0.97,
+                    0.99,
+                    0.86,
+                    0.82,
+                    0.83,
+                    0.82,
+                    0.91,
+                    0.87,
+                    0.86,
+                    0.84,
+                    0.74,
+                    0.76,
+                    0.73,
+                    0.71,
+                    0.65,
+                    0.75,
+                    0.75,
+                    0.72,
+                    0.67,
+                    0.69,
+                    0.89,
+                    0.86,
+                    0.86,
+                    0.85,
+                    0.86,
+                    0.91,
+                    0.9,
+                    0.92,
+                    0.88,
+                    0.84,
+                    0.91,
+                    0.9,
+                    0.88,
+                    0.88,
+                    0.88,
+                    0.97,
+                    0.99,
+                    0.92,
+                    0.86,
+                    0.87,
+                    0.89,
+                    0.87,
+                    0.87,
+                    0.89,
+                    0.87,
+                    0.89,
+                    0.89,
+                    0.85,
+                    0.88,
+                    0.89,
+                    0.86,
+                    0.87,
+                    0.83,
+                    0.81,
+                    0.85,
+                    0.83,
+                    0.9,
+                    0.81,
+                    0.8,
+                    0.73,
+                    0.71,
+                    0.88,
+                    0.87,
+                    0.79,
+                    0.78,
+                    0.76,
+                    0.86,
+                    0.87,
+                    0.79,
+                    0.79,
+                    0.98,
+                    0.99,
+                    0.99,
+                    0.9,
+                    0.83,
+                    0.8,
+                    0.88,
+                    0.86,
+                    0.89,
+                    0.86,
+                    0.91,
+                    0.89,
+                    0.86,
+                    0.9,
+                    0.88,
+                    0.89,
+                    0.86,
+                    0.85,
+                    0.88,
+                    0.86,
+                    0.87,
+                    0.85,
+                    0.89,
+                    0.9,
+                    0.9,
+                    0.89,
+                    0.88,
+                    0.87,
+                    0.87,
+                    0.86,
+                    0.86,
+                    0.87,
+                    0.92,
+                    0.86,
+                    0.88,
+                    0.87,
+                    0.99,
+                    0.99,
+                    0.94,
+                    0.84,
+                    0.89,
+                    0.85,
+                    0.87,
+                    0.89,
+                    0.85,
+                    0.89,
+                    0.89,
+                    0.9,
+                    0.86,
+                    0.9,
+                    0.87,
+                    0.9,
+                    0.9,
+                    0.85,
+                    0.87,
+                    0.88,
+                    0.88,
+                    0.88,
+                    0.88,
+                    0.89,
+                    0.89,
+                    0.88,
+                    0.86,
+                    0.9,
+                    0.9,
+                    0.9,
+                    0.86,
+                    0.9,
+                    0.9,
+                    0.85,
+                    0.92,
+                    0.95,
+                    0.96,
+                    0.99,
+                    0.89,
+                    0.9,
+                    0.91,
+                    0.9,
+                    0.88,
+                    0.89,
+                    0.86,
+                    0.9,
+                    0.88,
+                    0.87,
+                    0.86,
+                    0.89,
+                    0.92,
+                    0.9,
+                    0.9,
+                    0.89,
+                    0.91,
+                    0.92,
+                    0.92,
+                    0.91,
+                    0.91,
+                    0.9,
+                    0.92,
+                    0.92,
+                    0.9,
+                    0.91,
+                    0.91,
+                    0.92,
+                    0.91,
+                    0.9,
+                    0.89,
+                    0.9,
+                    0.91,
+                    1,
+                    0.99,
+                    0.94,
+                    0.67,
+                    0.71,
+                    0.72,
+                    0.9,
+                    0.79,
+                    0.69,
+                    0.72,
+                    0.65,
+                    0.91,
+                    0.89,
+                    0.89,
+                    0.89,
+                    0.84,
+                    0.91,
+                    0.9,
+                    0.88,
+                    0.91,
+                    0.88,
+                    0.86,
+                    0.88,
+                    0.89,
+                    0.91,
+                    0.89,
+                    0.88,
+                    0.9,
+                    0.88,
+                    0.92,
+                    0.91,
+                    0.89,
+                    0.89,
+                    0.89,
+                    0.87,
+                    0.98,
+                    0.97,
+                    0.98,
+                    0.9,
+                    0.89,
+                    0.91,
+                    0.88,
+                    0.87,
+                    0.87,
+                    0.89,
+                    0.89,
+                    0.93,
+                    0.9,
+                    0.9,
+                    0.92,
+                    0.9,
+                    0.91,
+                    0.89,
+                    0.9,
+                    0.88,
+                    0.88,
+                    0.89,
+                    0.91,
+                    0.89,
+                    0.89,
+                    0.93,
+                    0.9,
+                    0.91,
+                    0.87,
+                    0.87,
+                    0.85,
+                    0.86,
+                    0.85,
+                    0.86,
+                    0.85,
+                    0.85,
+                    0.95,
+                    0.98,
+                    0.89,
+                    0.85,
+                    0.85,
+                    0.86,
+                    0.84,
+                    0.86,
+                    0.85,
+                    0.85,
+                    0.85,
+                    0.84,
+                    0.86,
+                    0.86,
+                    0.86,
+                    0.84,
+                    0.86,
+                    0.84,
+                    0.88,
+                    0.85,
+                    0.84,
+                    0.85,
+                    0.86,
+                    0.87,
+                    0.86,
+                    0.86,
+                    0.8,
+                    0.85,
+                    0.87,
+                    0.86,
+                    0.88,
+                    0.86,
+                    0.87,
+                    0.87,
+                    0.91,
+                    0.96,
+                    0.98,
+                    1,
+                    0.87,
+                    0.89,
+                    0.88,
+                    0.92,
+                    0.91,
+                    0.88,
+                    0.91,
+                    0.9,
+                    0.9,
+                    0.86,
+                    0.91,
+                    0.87,
+                    0.89,
+                    0.9,
+                    0.88,
+                    0.9,
+                    0.94,
+                    0.9,
+                    0.91,
+                    0.89,
+                    0.9,
+                    0.9,
+                    0.88,
+                    0.91,
+                    0.91,
+                    0.9,
+                    0.92,
+                    0.91,
+                    0.9,
+                    0.89,
+                    0.91,
+                    0.89,
+                    0.89,
+                    0.96,
+                    0.99,
+                    0.91,
+                    0.77,
+                    0.9,
+                    0.74,
+                    0.7,
+                    0.63,
+                    0.6,
+                    0.52,
+                    0.45,
+                    0.39,
+                    0.26,
+                    0.11,
+                    0,
+                    0,
+                    0
+                  ]
+                }
               },
               {
                 "__META__": {
@@ -13931,6 +12621,1316 @@
                     0
                   ]
                 }
+              },
+              {
+                "__META__": {
+                  "fields": [
+                    "uuid",
+                    "email",
+                    "username",
+                    "name",
+                    "role",
+                    "admin",
+                    "website",
+                    "about",
+                    "slug",
+                    "profilePicture",
+                    "headerImage",
+                    "followed",
+                    "artist",
+                    "songwriter",
+                    "commissionUser",
+                    "invited",
+                    "facebook",
+                    "instagram",
+                    "itunes",
+                    "spotify",
+                    "twitter",
+                    "youtube",
+                    "primeSubscriptionProductType",
+                    "currentStanding",
+                    "standingDifference",
+                    "staffRole",
+                    "church",
+                    "location",
+                    "commissionAccountsCount",
+                    "emailDeliveryFailuresCount",
+                    "connectedToCcliAccount",
+                    "ccliIntegrationRejectedAt",
+                    "worshipToolsUserEmail",
+                    "notifyWhenLowCredits",
+                    "notifyOnCreditBundlePurchase",
+                    "upgradableMultitracks",
+                    "creditBalance",
+                    "storageUsage",
+                    "storageUsageLimit",
+                    "storageUsageWarningOffset"
+                  ],
+                  "id": "74879",
+                  "jsonapiMeta": {
+                    "albumsCount": 90,
+                    "compositionsCount": 0,
+                    "followedCount": 0,
+                    "followersCount": 70,
+                    "multitracksCount": 310,
+                    "patchBundlesCount": 0,
+                    "patchesCount": 0,
+                    "songsCount": 469
+                  },
+                  "jsonapiPersisted": true,
+                  "jsonapiRefLinks": {},
+                  "jsonapiRefMeta": {
+                    "userAccount": {
+                      "included": false
+                    }
+                  },
+                  "refs": {
+                    "billingAddress": {
+                      "model": "addresses",
+                      "type": 0
+                    },
+                    "commissionAccounts": {
+                      "model": "commission_accounts",
+                      "type": 1
+                    },
+                    "followings": {
+                      "model": "users",
+                      "type": 1
+                    },
+                    "loginDetails": {
+                      "model": "login_details",
+                      "type": 0
+                    },
+                    "memberTeams": {
+                      "model": "teams",
+                      "type": 1
+                    },
+                    "multitrackUpload": {
+                      "model": "multitrack_uploads",
+                      "type": 0
+                    },
+                    "payeeAddress": {
+                      "model": "addresses",
+                      "type": 0
+                    },
+                    "personalMultitrack": {
+                      "model": "personal_multitracks",
+                      "type": 0
+                    },
+                    "personalMultitrackUpload": {
+                      "model": "personal_multitrack_uploads",
+                      "type": 0
+                    },
+                    "primeSubscription": {
+                      "model": "subscriptions",
+                      "type": 0
+                    },
+                    "primeSubscriptionProduct": {
+                      "model": "subscription_product",
+                      "type": 0
+                    },
+                    "producerRequest": {
+                      "model": "producer_requests",
+                      "type": 0
+                    },
+                    "producerUpload": {
+                      "model": "producer_uploads",
+                      "type": 0
+                    },
+                    "shippingAddress": {
+                      "model": "addresses",
+                      "type": 0
+                    },
+                    "team": {
+                      "model": "teams",
+                      "type": 0
+                    },
+                    "userAccount": {
+                      "model": "accounts",
+                      "type": 0
+                    }
+                  },
+                  "type": "users"
+                },
+                "about": "We are empowering worship leaders and musicians online towards their calling, with in depth craft training and genuine heart training. Know your instrument - Love your God.",
+                "admin": false,
+                "artist": true,
+                "commissionAccounts": [],
+                "commissionUser": true,
+                "currentStanding": null,
+                "email": "finance@worshipinitiative.com",
+                "facebook": "https://www.facebook.com/theworshipinitiative",
+                "followed": null,
+                "followings": [],
+                "headerImage": {
+                  "heroUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/public/4a310e81ad78b5b14b25fcf4b02fb299.jpg",
+                  "largeUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/public/e027a72e4d4b85255915e09e290ec504.jpg",
+                  "originalUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/public/d52e423d48d9eaf8e8815a6611d064c0.jpg",
+                  "smallUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/public/a3165f274f4a5564f27295b5fae6ff4a.jpg"
+                },
+                "instagram": "https://www.instagram.com/theworshipinitiative/",
+                "invited": false,
+                "itunes": "https://music.apple.com/WebObjects/MZStore.woa/wa/viewCollaboration?cc=us&ids=1467931124-15773765",
+                "memberTeams": [],
+                "name": "The Worship Initiative",
+                "primeSubscriptionProductType": "free",
+                "profilePicture": {
+                  "facebookUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/a037eb383d0aec4f6cf8161a48b7b260.png",
+                  "largeUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/64d532bde543d0106408dacdd2bfe7ea.png",
+                  "mediumUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/a176c56643062693aee70ff424368ab7.png",
+                  "originalUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/9c01c4718329638f85dc3f03b5b3f019.png",
+                  "preloaderUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/06bfcb709d7f4ba7d697ea80c531653e.png",
+                  "smallUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/2af7b6dd2cae51b5d11f9f5521554925.png",
+                  "thumbnailUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/15370c239f2cd07c48512207ec678a21.png",
+                  "twitterUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/7556d6b345e2756ce7befc2990bfb94c.png"
+                },
+                "role": "customer",
+                "slug": "theworshipinitiative-ee9baccc-c69d-4000-b1f6-41c0f7e6f5d3",
+                "songwriter": false,
+                "spotify": "https://open.spotify.com/artist/1bMkQIx4MpNHLxoylvipdQ?si=Jtkl1MA7RWCdVNI_qbPcQg",
+                "standingDifference": null,
+                "twitter": "https://twitter.com/wrshpinitiative",
+                "username": "TheWorshipInitiative",
+                "uuid": "ee9baccc-c69d-4000-b1f6-41c0f7e6f5d3",
+                "website": "https://theworshipinitiative.com",
+                "youtube": "https://www.youtube.com/channel/UCOYifVjQCutgpfP0lGTwbsw"
+              },
+              {
+                "__META__": {
+                  "fields": [
+                    "uuid",
+                    "email",
+                    "username",
+                    "name",
+                    "role",
+                    "admin",
+                    "website",
+                    "about",
+                    "slug",
+                    "profilePicture",
+                    "headerImage",
+                    "followed",
+                    "artist",
+                    "songwriter",
+                    "commissionUser",
+                    "invited",
+                    "facebook",
+                    "instagram",
+                    "itunes",
+                    "spotify",
+                    "twitter",
+                    "youtube",
+                    "primeSubscriptionProductType",
+                    "currentStanding",
+                    "standingDifference",
+                    "staffRole",
+                    "church",
+                    "location",
+                    "commissionAccountsCount",
+                    "emailDeliveryFailuresCount",
+                    "connectedToCcliAccount",
+                    "ccliIntegrationRejectedAt",
+                    "worshipToolsUserEmail",
+                    "notifyWhenLowCredits",
+                    "notifyOnCreditBundlePurchase",
+                    "upgradableMultitracks",
+                    "creditBalance",
+                    "storageUsage",
+                    "storageUsageLimit",
+                    "storageUsageWarningOffset"
+                  ],
+                  "id": "509535",
+                  "jsonapiMeta": {
+                    "albumsCount": 25,
+                    "compositionsCount": 227,
+                    "followedCount": 0,
+                    "followersCount": 8,
+                    "multitracksCount": 44,
+                    "patchBundlesCount": 0,
+                    "patchesCount": 0,
+                    "songsCount": 69
+                  },
+                  "jsonapiPersisted": true,
+                  "jsonapiRefLinks": {},
+                  "jsonapiRefMeta": {
+                    "userAccount": {
+                      "included": false
+                    }
+                  },
+                  "refs": {
+                    "billingAddress": {
+                      "model": "addresses",
+                      "type": 0
+                    },
+                    "commissionAccounts": {
+                      "model": "commission_accounts",
+                      "type": 1
+                    },
+                    "followings": {
+                      "model": "users",
+                      "type": 1
+                    },
+                    "loginDetails": {
+                      "model": "login_details",
+                      "type": 0
+                    },
+                    "memberTeams": {
+                      "model": "teams",
+                      "type": 1
+                    },
+                    "multitrackUpload": {
+                      "model": "multitrack_uploads",
+                      "type": 0
+                    },
+                    "payeeAddress": {
+                      "model": "addresses",
+                      "type": 0
+                    },
+                    "personalMultitrack": {
+                      "model": "personal_multitracks",
+                      "type": 0
+                    },
+                    "personalMultitrackUpload": {
+                      "model": "personal_multitrack_uploads",
+                      "type": 0
+                    },
+                    "primeSubscription": {
+                      "model": "subscriptions",
+                      "type": 0
+                    },
+                    "primeSubscriptionProduct": {
+                      "model": "subscription_product",
+                      "type": 0
+                    },
+                    "producerRequest": {
+                      "model": "producer_requests",
+                      "type": 0
+                    },
+                    "producerUpload": {
+                      "model": "producer_uploads",
+                      "type": 0
+                    },
+                    "shippingAddress": {
+                      "model": "addresses",
+                      "type": 0
+                    },
+                    "team": {
+                      "model": "teams",
+                      "type": 0
+                    },
+                    "userAccount": {
+                      "model": "accounts",
+                      "type": 0
+                    }
+                  },
+                  "type": "users"
+                },
+                "about": "",
+                "admin": false,
+                "artist": true,
+                "commissionAccounts": [],
+                "commissionUser": false,
+                "currentStanding": null,
+                "email": null,
+                "facebook": "https://www.facebook.com/matthewwest",
+                "followed": null,
+                "followings": [],
+                "headerImage": {
+                  "heroUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/public/acab2de0dd7e3cb2f549d988c18e063e.jpg",
+                  "largeUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/public/836d0c057081392ed79c260030b53cc2.jpg",
+                  "originalUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/public/2ccdd1079f43360b9024d7ece7a3f02f.jpg",
+                  "smallUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/public/d85c4087c5c419c32b67c3c20fb30405.jpg"
+                },
+                "instagram": "https://www.instagram.com/matthewjwest/",
+                "invited": false,
+                "itunes": "https://itunes.apple.com/us/artist/matthew-west/3847175?ign-gact=3&ls=1",
+                "memberTeams": [],
+                "name": "Matthew West",
+                "primeSubscriptionProductType": "free",
+                "profilePicture": {
+                  "facebookUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/9447931f61ebc4c1e1935f7f329bc5f9.jpg",
+                  "largeUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/8441c620a10c4ac47a6df2b364a96d50.jpg",
+                  "mediumUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/1459797324637ced309ca055b5c0b46a.jpg",
+                  "originalUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/860b5c11394e970f359f2ee9490ca95f.jpg",
+                  "preloaderUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/b28d2132843d789354be85dcf9183ea9.jpg",
+                  "smallUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/c35d9c2378243827affb7352c073d2f8.jpg",
+                  "thumbnailUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/7eadc4c5f7db871a84994e3b8042ecf1.jpg",
+                  "twitterUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/75b337cd036895cec91ce62f2f76168e.jpg"
+                },
+                "role": null,
+                "slug": "matthew_west---artist-181d15ea-09eb-4434-8ccd-06f2bc349fb4",
+                "songwriter": true,
+                "spotify": "https://open.spotify.com/artist/6e8OTLDQpaz1Tl2GEaxsNj?autoplay=true&v=A",
+                "standingDifference": null,
+                "twitter": "https://twitter.com/matthew_west",
+                "username": "matthew_west---artist",
+                "uuid": "181d15ea-09eb-4434-8ccd-06f2bc349fb4",
+                "website": "http://matthewwest.com/",
+                "youtube": "https://www.youtube.com/channel/UCs7x1ETqOho69bBQqHCJx7A"
+              },
+              {
+                "__META__": {
+                  "fields": [
+                    "uuid",
+                    "email",
+                    "username",
+                    "name",
+                    "role",
+                    "admin",
+                    "website",
+                    "about",
+                    "slug",
+                    "profilePicture",
+                    "headerImage",
+                    "followed",
+                    "artist",
+                    "songwriter",
+                    "commissionUser",
+                    "invited",
+                    "facebook",
+                    "instagram",
+                    "itunes",
+                    "spotify",
+                    "twitter",
+                    "youtube",
+                    "primeSubscriptionProductType",
+                    "currentStanding",
+                    "standingDifference",
+                    "staffRole",
+                    "church",
+                    "location",
+                    "commissionAccountsCount",
+                    "emailDeliveryFailuresCount",
+                    "connectedToCcliAccount",
+                    "ccliIntegrationRejectedAt",
+                    "worshipToolsUserEmail",
+                    "notifyWhenLowCredits",
+                    "notifyOnCreditBundlePurchase",
+                    "upgradableMultitracks",
+                    "creditBalance",
+                    "storageUsage",
+                    "storageUsageLimit",
+                    "storageUsageWarningOffset"
+                  ],
+                  "id": "654219",
+                  "jsonapiMeta": {
+                    "albumsCount": 6,
+                    "compositionsCount": 0,
+                    "followedCount": 2,
+                    "followersCount": 23,
+                    "multitracksCount": 109,
+                    "patchBundlesCount": 0,
+                    "patchesCount": 0,
+                    "songsCount": 109
+                  },
+                  "jsonapiPersisted": true,
+                  "jsonapiRefLinks": {},
+                  "jsonapiRefMeta": {
+                    "userAccount": {
+                      "included": false
+                    }
+                  },
+                  "refs": {
+                    "billingAddress": {
+                      "model": "addresses",
+                      "type": 0
+                    },
+                    "commissionAccounts": {
+                      "model": "commission_accounts",
+                      "type": 1
+                    },
+                    "followings": {
+                      "model": "users",
+                      "type": 1
+                    },
+                    "loginDetails": {
+                      "model": "login_details",
+                      "type": 0
+                    },
+                    "memberTeams": {
+                      "model": "teams",
+                      "type": 1
+                    },
+                    "multitrackUpload": {
+                      "model": "multitrack_uploads",
+                      "type": 0
+                    },
+                    "payeeAddress": {
+                      "model": "addresses",
+                      "type": 0
+                    },
+                    "personalMultitrack": {
+                      "model": "personal_multitracks",
+                      "type": 0
+                    },
+                    "personalMultitrackUpload": {
+                      "model": "personal_multitrack_uploads",
+                      "type": 0
+                    },
+                    "primeSubscription": {
+                      "model": "subscriptions",
+                      "type": 0
+                    },
+                    "primeSubscriptionProduct": {
+                      "model": "subscription_product",
+                      "type": 0
+                    },
+                    "producerRequest": {
+                      "model": "producer_requests",
+                      "type": 0
+                    },
+                    "producerUpload": {
+                      "model": "producer_uploads",
+                      "type": 0
+                    },
+                    "shippingAddress": {
+                      "model": "addresses",
+                      "type": 0
+                    },
+                    "team": {
+                      "model": "teams",
+                      "type": 0
+                    },
+                    "userAccount": {
+                      "model": "accounts",
+                      "type": 0
+                    }
+                  },
+                  "type": "users"
+                },
+                "about": "The Worship Portal provides resources and encouragement to worship leaders and teams across the world. Our tracks are used anywhere from small house churches with no worship team all the way up to The Potter\u2019s House with TD Jakes! We offer our tracks in all 12 keys, as lyric videos, multitracks, and alongside other great resources such as pads and videos here on the YouTube Channel.",
+                "admin": false,
+                "artist": true,
+                "commissionAccounts": [],
+                "commissionUser": false,
+                "currentStanding": null,
+                "email": "jon@theworshipportal.com",
+                "facebook": "",
+                "followed": null,
+                "followings": [],
+                "headerImage": null,
+                "instagram": "https://www.instagram.com/TheWorshipPortal",
+                "invited": false,
+                "itunes": "https://music.apple.com/us/artist/worship-portal/1467023394",
+                "memberTeams": [],
+                "name": "The Worship Portal",
+                "primeSubscriptionProductType": "free",
+                "profilePicture": {
+                  "facebookUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/ad623c8b8bb7c4c99e9ac14e63671c43.png",
+                  "largeUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/b3a8509c4b7f264add0f812dfa092137.png",
+                  "mediumUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/e2d248e1cdaa681529dacfbe5c1a7564.png",
+                  "originalUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/5c13207fc06cef2dcd6d61be637c9079.png",
+                  "preloaderUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/cd9128b408b1db8804dd2f555de03c3f.png",
+                  "smallUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/6032b160bb000b3b95fc4d1ce0ddf370.png",
+                  "thumbnailUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/97c1d9b35ac2e2579a5780cb96cbbeb4.png",
+                  "twitterUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/3c19aa927da2851ab7b21bf9501c4684.png"
+                },
+                "role": "customer",
+                "slug": "theworshipportal-ac7e4fdb-9bb4-48dd-be25-3b4ae31cb677",
+                "songwriter": false,
+                "spotify": "https://open.spotify.com/artist/2BetZBR8p361ds2CsQUbbM?si=9gJw3O2VSV6NsYqpJ0gj4A",
+                "standingDifference": null,
+                "twitter": "https://www.youtube.com/Worship_Portal",
+                "username": "theworshipportal",
+                "uuid": "ac7e4fdb-9bb4-48dd-be25-3b4ae31cb677",
+                "website": "https://www.theworshipportal.com",
+                "youtube": "https://www.youtube.com/TheWorshipPortal"
+              },
+              {
+                "__META__": {
+                  "fields": [
+                    "uuid",
+                    "email",
+                    "username",
+                    "name",
+                    "role",
+                    "admin",
+                    "website",
+                    "about",
+                    "slug",
+                    "profilePicture",
+                    "headerImage",
+                    "followed",
+                    "artist",
+                    "songwriter",
+                    "commissionUser",
+                    "invited",
+                    "facebook",
+                    "instagram",
+                    "itunes",
+                    "spotify",
+                    "twitter",
+                    "youtube",
+                    "primeSubscriptionProductType",
+                    "currentStanding",
+                    "standingDifference",
+                    "staffRole",
+                    "church",
+                    "location",
+                    "commissionAccountsCount",
+                    "emailDeliveryFailuresCount",
+                    "connectedToCcliAccount",
+                    "ccliIntegrationRejectedAt",
+                    "worshipToolsUserEmail",
+                    "notifyWhenLowCredits",
+                    "notifyOnCreditBundlePurchase",
+                    "upgradableMultitracks",
+                    "creditBalance",
+                    "storageUsage",
+                    "storageUsageLimit",
+                    "storageUsageWarningOffset"
+                  ],
+                  "id": "593161",
+                  "jsonapiMeta": {
+                    "albumsCount": 29,
+                    "compositionsCount": 0,
+                    "followedCount": 0,
+                    "followersCount": 62,
+                    "multitracksCount": 219,
+                    "patchBundlesCount": 0,
+                    "patchesCount": 0,
+                    "songsCount": 229
+                  },
+                  "jsonapiPersisted": true,
+                  "jsonapiRefLinks": {},
+                  "jsonapiRefMeta": {
+                    "userAccount": {
+                      "included": false
+                    }
+                  },
+                  "refs": {
+                    "billingAddress": {
+                      "model": "addresses",
+                      "type": 0
+                    },
+                    "commissionAccounts": {
+                      "model": "commission_accounts",
+                      "type": 1
+                    },
+                    "followings": {
+                      "model": "users",
+                      "type": 1
+                    },
+                    "loginDetails": {
+                      "model": "login_details",
+                      "type": 0
+                    },
+                    "memberTeams": {
+                      "model": "teams",
+                      "type": 1
+                    },
+                    "multitrackUpload": {
+                      "model": "multitrack_uploads",
+                      "type": 0
+                    },
+                    "payeeAddress": {
+                      "model": "addresses",
+                      "type": 0
+                    },
+                    "personalMultitrack": {
+                      "model": "personal_multitracks",
+                      "type": 0
+                    },
+                    "personalMultitrackUpload": {
+                      "model": "personal_multitrack_uploads",
+                      "type": 0
+                    },
+                    "primeSubscription": {
+                      "model": "subscriptions",
+                      "type": 0
+                    },
+                    "primeSubscriptionProduct": {
+                      "model": "subscription_product",
+                      "type": 0
+                    },
+                    "producerRequest": {
+                      "model": "producer_requests",
+                      "type": 0
+                    },
+                    "producerUpload": {
+                      "model": "producer_uploads",
+                      "type": 0
+                    },
+                    "shippingAddress": {
+                      "model": "addresses",
+                      "type": 0
+                    },
+                    "team": {
+                      "model": "teams",
+                      "type": 0
+                    },
+                    "userAccount": {
+                      "model": "accounts",
+                      "type": 0
+                    }
+                  },
+                  "type": "users"
+                },
+                "about": "We provide congregation friendly multitracks and other inspirational resources for churches of all sizes.",
+                "admin": false,
+                "artist": true,
+                "commissionAccounts": [],
+                "commissionUser": false,
+                "currentStanding": null,
+                "email": "movationproductions@gmail.com",
+                "facebook": "",
+                "followed": null,
+                "followings": [],
+                "headerImage": null,
+                "instagram": "",
+                "invited": false,
+                "itunes": "https://music.apple.com/gb/artist/the-worship-zone/1394738204",
+                "memberTeams": [],
+                "name": "The Worship Zone",
+                "primeSubscriptionProductType": "free",
+                "profilePicture": {
+                  "facebookUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/fbce301c1d1d374c7a2bcea27a8af07b.jpeg",
+                  "largeUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/76b064dcf308d9bdccde7d244f06a66c.jpeg",
+                  "mediumUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/fe3f0b6ee0f372295248e55e4bcb4190.jpeg",
+                  "originalUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/4136eeefcd08093b7dd784e6a7470972.jpeg",
+                  "preloaderUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/a231bf3a92b3b6ade90e278832421552.jpeg",
+                  "smallUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/262613642cdc334804145806a70d24f5.jpeg",
+                  "thumbnailUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/300a3b089f91f014d3e8afac6c78fd9c.jpeg",
+                  "twitterUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/144aa286f732691ccec27bc37a37f8a1.jpeg"
+                },
+                "role": "customer",
+                "slug": "multitracksforworship-6a2044dc-0202-4e47-89f6-a752cac4012b",
+                "songwriter": false,
+                "spotify": "https://open.spotify.com/artist/6FXGx2DE5KZjQNCGdw4FJE?si=gZB37YQhS5KVsMPfy08cUQ",
+                "standingDifference": null,
+                "twitter": "",
+                "username": "MultiTracksForWorship",
+                "uuid": "6a2044dc-0202-4e47-89f6-a752cac4012b",
+                "website": "https://www.theworshipzone.com",
+                "youtube": "https://www.youtube.com/@WorshipLyricVideosOfficial"
+              },
+              {
+                "__META__": {
+                  "fields": [
+                    "uuid",
+                    "email",
+                    "username",
+                    "name",
+                    "role",
+                    "admin",
+                    "website",
+                    "about",
+                    "slug",
+                    "profilePicture",
+                    "headerImage",
+                    "followed",
+                    "artist",
+                    "songwriter",
+                    "commissionUser",
+                    "invited",
+                    "facebook",
+                    "instagram",
+                    "itunes",
+                    "spotify",
+                    "twitter",
+                    "youtube",
+                    "primeSubscriptionProductType",
+                    "currentStanding",
+                    "standingDifference",
+                    "staffRole",
+                    "church",
+                    "location",
+                    "commissionAccountsCount",
+                    "emailDeliveryFailuresCount",
+                    "connectedToCcliAccount",
+                    "ccliIntegrationRejectedAt",
+                    "worshipToolsUserEmail",
+                    "notifyWhenLowCredits",
+                    "notifyOnCreditBundlePurchase",
+                    "upgradableMultitracks",
+                    "creditBalance",
+                    "storageUsage",
+                    "storageUsageLimit",
+                    "storageUsageWarningOffset"
+                  ],
+                  "id": "510059",
+                  "jsonapiMeta": {
+                    "albumsCount": 19,
+                    "compositionsCount": 0,
+                    "followedCount": 0,
+                    "followersCount": 9,
+                    "multitracksCount": 26,
+                    "patchBundlesCount": 0,
+                    "patchesCount": 0,
+                    "songsCount": 86
+                  },
+                  "jsonapiPersisted": true,
+                  "jsonapiRefLinks": {},
+                  "jsonapiRefMeta": {
+                    "userAccount": {
+                      "included": false
+                    }
+                  },
+                  "refs": {
+                    "billingAddress": {
+                      "model": "addresses",
+                      "type": 0
+                    },
+                    "commissionAccounts": {
+                      "model": "commission_accounts",
+                      "type": 1
+                    },
+                    "followings": {
+                      "model": "users",
+                      "type": 1
+                    },
+                    "loginDetails": {
+                      "model": "login_details",
+                      "type": 0
+                    },
+                    "memberTeams": {
+                      "model": "teams",
+                      "type": 1
+                    },
+                    "multitrackUpload": {
+                      "model": "multitrack_uploads",
+                      "type": 0
+                    },
+                    "payeeAddress": {
+                      "model": "addresses",
+                      "type": 0
+                    },
+                    "personalMultitrack": {
+                      "model": "personal_multitracks",
+                      "type": 0
+                    },
+                    "personalMultitrackUpload": {
+                      "model": "personal_multitrack_uploads",
+                      "type": 0
+                    },
+                    "primeSubscription": {
+                      "model": "subscriptions",
+                      "type": 0
+                    },
+                    "primeSubscriptionProduct": {
+                      "model": "subscription_product",
+                      "type": 0
+                    },
+                    "producerRequest": {
+                      "model": "producer_requests",
+                      "type": 0
+                    },
+                    "producerUpload": {
+                      "model": "producer_uploads",
+                      "type": 0
+                    },
+                    "shippingAddress": {
+                      "model": "addresses",
+                      "type": 0
+                    },
+                    "team": {
+                      "model": "teams",
+                      "type": 0
+                    },
+                    "userAccount": {
+                      "model": "accounts",
+                      "type": 0
+                    }
+                  },
+                  "type": "users"
+                },
+                "about": "",
+                "admin": false,
+                "artist": true,
+                "commissionAccounts": [],
+                "commissionUser": false,
+                "currentStanding": null,
+                "email": null,
+                "facebook": "https://www.facebook.com/maranathamusicofficial/",
+                "followed": null,
+                "followings": [],
+                "headerImage": null,
+                "instagram": "https://www.instagram.com/maranatha_music/",
+                "invited": false,
+                "itunes": "https://itunes.apple.com/us/artist/maranatha-music/220299719",
+                "memberTeams": [],
+                "name": "Maranatha! Music",
+                "primeSubscriptionProductType": "free",
+                "profilePicture": {
+                  "facebookUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/e2c77e10ea99c964a040332a4fca7ac2.jpg",
+                  "largeUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/689fd2d030955e1d54e8d8830d647381.jpg",
+                  "mediumUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/abee4626156b56aa593df990257454d3.jpg",
+                  "originalUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/51c1778f0f8a7607edbe79c6fc109b62.jpg",
+                  "preloaderUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/c67a76d76d6f19f3565474ffd6ed81bd.jpg",
+                  "smallUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/337219197e047a26a7f0b277d629bb32.jpg",
+                  "thumbnailUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/8dc51c46615fe6683acd8d002d96648a.jpg",
+                  "twitterUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/727486ef0a8c1c3e2e5f7d98024795c5.jpg"
+                },
+                "role": null,
+                "slug": "maranatha!_music---artist-fdf3a063-1f7a-4565-8395-867516fa364d",
+                "songwriter": false,
+                "spotify": "https://open.spotify.com/artist/67OFzndMlzj7cDF2BqnwYe?autoplay=true&v=A",
+                "standingDifference": null,
+                "twitter": "https://twitter.com/maranathamusic?lang=en",
+                "username": "maranatha!_music---artist",
+                "uuid": "fdf3a063-1f7a-4565-8395-867516fa364d",
+                "website": "https://www.maranathamusic.com/",
+                "youtube": "https://www.youtube.com/channel/UC_0S4QJ0sVS_HEuBYPSdJJw?pbjreload=10"
+              },
+              {
+                "__META__": {
+                  "fields": [
+                    "title",
+                    "artwork",
+                    "songSelectLink",
+                    "youtubeLink",
+                    "chordChartLink",
+                    "albumItunesLink",
+                    "albumSpotifyLink",
+                    "ccliNumber",
+                    "publishedAt",
+                    "approved",
+                    "duration",
+                    "slug",
+                    "masterMultitracksCount",
+                    "premiumMultitracksCount",
+                    "communityMultitracksCount",
+                    "enhancementMultitracksCount",
+                    "patchesCount",
+                    "publishingInfo",
+                    "purchaseCounter",
+                    "liteMultitracksCount",
+                    "createdAt",
+                    "updatedAt"
+                  ],
+                  "id": "25957",
+                  "jsonapiPersisted": true,
+                  "jsonapiRefLinks": {},
+                  "jsonapiRefMeta": {
+                    "album": {
+                      "included": false
+                    },
+                    "songwriters": {
+                      "included": false
+                    }
+                  },
+                  "refs": {
+                    "album": {
+                      "model": "albums",
+                      "type": 0
+                    },
+                    "artist": {
+                      "model": "users",
+                      "type": 0
+                    },
+                    "multitracks": {
+                      "model": "multitracks",
+                      "type": 1
+                    },
+                    "songwriters": {
+                      "model": "users",
+                      "type": 1
+                    }
+                  },
+                  "type": "songs"
+                },
+                "albumItunesLink": "https://music.apple.com/us/album/goodbye-yesterday-feat-travis-warren-grace-tanner-single/1823215085",
+                "albumSpotifyLink": "https://open.spotify.com/track/5FebIDWhVhxxT3zVG5DlmY?si=f952b385d9574a01",
+                "approved": true,
+                "artist": "74879",
+                "artwork": {
+                  "facebookUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/8af829ed64c39e3ff3a06e373c3850b0.jpg",
+                  "largeUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/1f320813fc0dc379ff92b0c2e9564439.jpg",
+                  "mediumUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/1d1f4a2b1db3484578382449db7d4b08.jpg",
+                  "originalUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/60208364fa88fd847628a7bada17d406.jpg",
+                  "preloaderUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/a41e99e84c2e50dfe1550330da47a520.jpg",
+                  "smallUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/674a826aa49f89cc86367eecde718212.jpg",
+                  "thumbnailUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/91bf633cbe9279553b9e7d20ff26d9e4.jpg",
+                  "twitterUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/fc0c7e67ab3608629c09ac69bc236c9c.jpg"
+                },
+                "ccliNumber": "7231931",
+                "chordChartLink": "",
+                "communityMultitracksCount": 0,
+                "createdAt": "2025-08-04T13:18:42.919-05:00",
+                "duration": "-",
+                "enhancementMultitracksCount": 0,
+                "liteMultitracksCount": 0,
+                "masterMultitracksCount": 1,
+                "multitracks": [],
+                "patchesCount": 0,
+                "premiumMultitracksCount": 0,
+                "publishedAt": "2025-08-08T07:41:23.649-05:00",
+                "publishingInfo": "\u00a9 2024 Elevation Worship Publishing2 (ASCAP) / Original Wong Publishing (BMI) / Bell Music Publishing (BMI) / Music by Elevation Worship Publishing (BMI) (admin at EssentialMusicPublishing.com) / Three Tulips\r\nDVOUT Music Songs (adm at DVOUT). All rights reserved. Used by permission.",
+                "purchaseCounter": 6,
+                "slug": "goodbye-yesterday-by-the-worship-initiative-25957",
+                "songSelectLink": "https://songselect.ccli.com/songs/7231931/goodbye-yesterday",
+                "songwriters": [],
+                "title": "Goodbye Yesterday",
+                "updatedAt": "2025-08-08T07:41:23.649-05:00",
+                "youtubeLink": "https://www.youtube.com/watch?v=AiVULcPe8Lw&list=RDAiVULcPe8Lw&start_radio=1"
+              },
+              {
+                "__META__": {
+                  "fields": [
+                    "title",
+                    "artwork",
+                    "songSelectLink",
+                    "youtubeLink",
+                    "chordChartLink",
+                    "albumItunesLink",
+                    "albumSpotifyLink",
+                    "ccliNumber",
+                    "publishedAt",
+                    "approved",
+                    "duration",
+                    "slug",
+                    "masterMultitracksCount",
+                    "premiumMultitracksCount",
+                    "communityMultitracksCount",
+                    "enhancementMultitracksCount",
+                    "patchesCount",
+                    "publishingInfo",
+                    "purchaseCounter",
+                    "liteMultitracksCount",
+                    "createdAt",
+                    "updatedAt"
+                  ],
+                  "id": "23183",
+                  "jsonapiPersisted": true,
+                  "jsonapiRefLinks": {},
+                  "jsonapiRefMeta": {
+                    "album": {
+                      "included": false
+                    },
+                    "songwriters": {
+                      "included": false
+                    }
+                  },
+                  "refs": {
+                    "album": {
+                      "model": "albums",
+                      "type": 0
+                    },
+                    "artist": {
+                      "model": "users",
+                      "type": 0
+                    },
+                    "multitracks": {
+                      "model": "multitracks",
+                      "type": 1
+                    },
+                    "songwriters": {
+                      "model": "users",
+                      "type": 1
+                    }
+                  },
+                  "type": "songs"
+                },
+                "albumItunesLink": "https://music.apple.com/us/album/dont-stop-praying-single/1716949675",
+                "albumSpotifyLink": "https://open.spotify.com/album/1nV08vXokWpBYEkd1Mjdmz?si=Z7WvuIlrTWeS6H8pyiW8tQ",
+                "approved": true,
+                "artist": "509535",
+                "artwork": {
+                  "facebookUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/b945175be0cdf0df2f2a297cc68dd655.jpg",
+                  "largeUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/76fe4c39a443b03e7ff8507086d3e9f4.jpg",
+                  "mediumUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/c9537d938bc41b1c6048fa97a334084f.jpg",
+                  "originalUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/ad4983eaa0c8028de9dfbaa6262670e2.jpg",
+                  "preloaderUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/f6167c046d409dfe6c2b4d92ec6781b7.jpg",
+                  "smallUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/11a5ca62782f66b8235a2cc0ccd66b53.jpg",
+                  "thumbnailUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/cdeea956faa443aaf236db5f326fe818.jpg",
+                  "twitterUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/37da06e2bd2c0daa1887225cf0c928e1.jpg"
+                },
+                "ccliNumber": "7236713",
+                "chordChartLink": "https://www.praisecharts.com/songs/details/85329/goodbye-yesterday-sheet-music/chords?XID=_loopcommunity",
+                "communityMultitracksCount": 0,
+                "createdAt": "2024-10-03T13:07:04.951-05:00",
+                "duration": "-",
+                "enhancementMultitracksCount": 0,
+                "liteMultitracksCount": 0,
+                "masterMultitracksCount": 1,
+                "multitracks": [],
+                "patchesCount": 0,
+                "premiumMultitracksCount": 0,
+                "publishedAt": "2024-10-09T09:59:25.316-05:00",
+                "publishingInfo": "\u00a9 Story House IV Music (ASCAP) (admin at EssentialMusicPublishing.com) / Combustion Five/Pruis Not Prius/Story House West Wing (ASCAP) (adm by Me Gusta Music). All rights reserved. Used by permission.",
+                "purchaseCounter": 0,
+                "slug": "goodbye-yesterday-by-matthew-west-23183",
+                "songSelectLink": "https://songselect.ccli.com/songs/7236713/goodbye-yesterday",
+                "songwriters": [],
+                "title": "Goodbye Yesterday",
+                "updatedAt": "2024-10-23T13:50:06.114-05:00",
+                "youtubeLink": "https://www.youtube.com/watch?v=RyTq_5_XvXs"
+              },
+              {
+                "__META__": {
+                  "fields": [
+                    "title",
+                    "artwork",
+                    "songSelectLink",
+                    "youtubeLink",
+                    "chordChartLink",
+                    "albumItunesLink",
+                    "albumSpotifyLink",
+                    "ccliNumber",
+                    "publishedAt",
+                    "approved",
+                    "duration",
+                    "slug",
+                    "masterMultitracksCount",
+                    "premiumMultitracksCount",
+                    "communityMultitracksCount",
+                    "enhancementMultitracksCount",
+                    "patchesCount",
+                    "publishingInfo",
+                    "purchaseCounter",
+                    "liteMultitracksCount",
+                    "createdAt",
+                    "updatedAt"
+                  ],
+                  "id": "23463",
+                  "jsonapiPersisted": true,
+                  "jsonapiRefLinks": {},
+                  "jsonapiRefMeta": {
+                    "album": {
+                      "included": false
+                    },
+                    "songwriters": {
+                      "included": false
+                    }
+                  },
+                  "refs": {
+                    "album": {
+                      "model": "albums",
+                      "type": 0
+                    },
+                    "artist": {
+                      "model": "users",
+                      "type": 0
+                    },
+                    "multitracks": {
+                      "model": "multitracks",
+                      "type": 1
+                    },
+                    "songwriters": {
+                      "model": "users",
+                      "type": 1
+                    }
+                  },
+                  "type": "songs"
+                },
+                "albumItunesLink": null,
+                "albumSpotifyLink": null,
+                "approved": true,
+                "artist": "654219",
+                "artwork": {
+                  "facebookUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/311c4cea361ca13523c100d774767e4c.png",
+                  "largeUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/07bed29d1993df3cfb0635ee9a67d83f.png",
+                  "mediumUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/a23731609f9e69fbdbd89a3b94079736.png",
+                  "originalUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/7f851b672cca05a65410c8ff08113cea.png",
+                  "preloaderUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/de83fc6be3179878587571f283e7f0db.png",
+                  "smallUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/f3e3bfd22cb86dfb95d53e85ff9bb171.png",
+                  "thumbnailUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/2de0d4ced764de2fd846feac278df92b.png",
+                  "twitterUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/70fa4304461d08c8ba299516b982e558.png"
+                },
+                "ccliNumber": "7231931",
+                "chordChartLink": "",
+                "communityMultitracksCount": 1,
+                "createdAt": "2024-10-22T16:21:07.841-05:00",
+                "duration": "-",
+                "enhancementMultitracksCount": 0,
+                "liteMultitracksCount": 0,
+                "masterMultitracksCount": 0,
+                "multitracks": [],
+                "patchesCount": 0,
+                "premiumMultitracksCount": 0,
+                "publishedAt": "2024-10-22T16:21:07.840-05:00",
+                "publishingInfo": "\u00a9 Elevation Worship Publishing2 (ASCAP) / Original Wong Publishing (BMI) / Bell Music Publishing (BMI) (admin at EssentialMusicPublishing.com) / Three Tulips/DVout Music Songs (ASCAP) (adm by DVout). All rights reserved. Used by permission.",
+                "purchaseCounter": 5,
+                "slug": "goodbye-yesterday-by-the-worship-portal-23463",
+                "songSelectLink": "https://songselect.ccli.com/songs/7231931/goodbye-yesterday",
+                "songwriters": [],
+                "title": "Goodbye Yesterday",
+                "updatedAt": "2025-05-06T01:32:42.661-05:00",
+                "youtubeLink": ""
+              },
+              {
+                "__META__": {
+                  "fields": [
+                    "title",
+                    "artwork",
+                    "songSelectLink",
+                    "youtubeLink",
+                    "chordChartLink",
+                    "albumItunesLink",
+                    "albumSpotifyLink",
+                    "ccliNumber",
+                    "publishedAt",
+                    "approved",
+                    "duration",
+                    "slug",
+                    "masterMultitracksCount",
+                    "premiumMultitracksCount",
+                    "communityMultitracksCount",
+                    "enhancementMultitracksCount",
+                    "patchesCount",
+                    "publishingInfo",
+                    "purchaseCounter",
+                    "liteMultitracksCount",
+                    "createdAt",
+                    "updatedAt"
+                  ],
+                  "id": "25042",
+                  "jsonapiPersisted": true,
+                  "jsonapiRefLinks": {},
+                  "jsonapiRefMeta": {
+                    "album": {
+                      "included": false
+                    },
+                    "songwriters": {
+                      "included": false
+                    }
+                  },
+                  "refs": {
+                    "album": {
+                      "model": "albums",
+                      "type": 0
+                    },
+                    "artist": {
+                      "model": "users",
+                      "type": 0
+                    },
+                    "multitracks": {
+                      "model": "multitracks",
+                      "type": 1
+                    },
+                    "songwriters": {
+                      "model": "users",
+                      "type": 1
+                    }
+                  },
+                  "type": "songs"
+                },
+                "albumItunesLink": "https://music.apple.com/us/album/the-worship-zone-28/1785967050",
+                "albumSpotifyLink": "https://open.spotify.com/album/3BwoNsYWsR3iVbltPaKRx1?si=lZcFDjIBTQ6FEcZcG8zC7A",
+                "approved": true,
+                "artist": "593161",
+                "artwork": {
+                  "facebookUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/2adad5376b7268bb0591f0ccf2ecea8b.jpg",
+                  "largeUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/be244b9f509998cda99c3e7e060685d9.jpg",
+                  "mediumUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/f07e562f07c14ad915c87bbb06034d03.jpg",
+                  "originalUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/19d86df17d7953d672200e8ee0a3761d.jpg",
+                  "preloaderUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/16244d8bd9c2c43e0e216cfb9a79945c.jpg",
+                  "smallUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/f81224f2a81b88fdebdea0b9980f5c8c.jpg",
+                  "thumbnailUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/9e2601bc82e5a43442dedc07915dbdae.jpg",
+                  "twitterUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/d741c30836c3907917db490c4c178d70.jpg"
+                },
+                "ccliNumber": "7231931",
+                "chordChartLink": "",
+                "communityMultitracksCount": 1,
+                "createdAt": "2025-05-01T13:35:56.759-05:00",
+                "duration": "-",
+                "enhancementMultitracksCount": 0,
+                "liteMultitracksCount": 0,
+                "masterMultitracksCount": 0,
+                "multitracks": [],
+                "patchesCount": 0,
+                "premiumMultitracksCount": 0,
+                "publishedAt": "2025-05-01T13:35:56.759-05:00",
+                "publishingInfo": "\u00a9 Elevation Worship Publishing2 (ASCAP) / Original Wong Publishing (BMI) / Bell Music Publishing (BMI) (admin at EssentialMusicPublishing.com) / Three Tulips/DVout Music Songs (ASCAP) (adm by DVout). All rights reserved. Used by permission.",
+                "purchaseCounter": 1,
+                "slug": "goodbye-yesterday-by-the-worship-zone-25042",
+                "songSelectLink": "https://songselect.ccli.com/songs/7231931/goodbye-yesterday",
+                "songwriters": [],
+                "title": "Goodbye Yesterday",
+                "updatedAt": "2025-05-01T13:35:56.759-05:00",
+                "youtubeLink": ""
+              },
+              {
+                "__META__": {
+                  "fields": [
+                    "title",
+                    "artwork",
+                    "songSelectLink",
+                    "youtubeLink",
+                    "chordChartLink",
+                    "albumItunesLink",
+                    "albumSpotifyLink",
+                    "ccliNumber",
+                    "publishedAt",
+                    "approved",
+                    "duration",
+                    "slug",
+                    "masterMultitracksCount",
+                    "premiumMultitracksCount",
+                    "communityMultitracksCount",
+                    "enhancementMultitracksCount",
+                    "patchesCount",
+                    "publishingInfo",
+                    "purchaseCounter",
+                    "liteMultitracksCount",
+                    "createdAt",
+                    "updatedAt"
+                  ],
+                  "id": "26344",
+                  "jsonapiPersisted": true,
+                  "jsonapiRefLinks": {},
+                  "jsonapiRefMeta": {
+                    "album": {
+                      "included": false
+                    },
+                    "songwriters": {
+                      "included": false
+                    }
+                  },
+                  "refs": {
+                    "album": {
+                      "model": "albums",
+                      "type": 0
+                    },
+                    "artist": {
+                      "model": "users",
+                      "type": 0
+                    },
+                    "multitracks": {
+                      "model": "multitracks",
+                      "type": 1
+                    },
+                    "songwriters": {
+                      "model": "users",
+                      "type": 1
+                    }
+                  },
+                  "type": "songs"
+                },
+                "albumItunesLink": "https://music.apple.com/us/album/worship-solutions-volume-six/1833371729",
+                "albumSpotifyLink": "https://open.spotify.com/album/5z8nVl9TvehwSDvSsu8x3c?si=aZX236_xQIeZJllClLSTFw",
+                "approved": true,
+                "artist": "510059",
+                "artwork": {
+                  "facebookUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/be7c98147494aa9b6630192b3b1a17a1.jpg",
+                  "largeUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/31f397f239a04c2870d493d97a4e758d.jpg",
+                  "mediumUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/24c0e8e88416b164988b7f3cd5d5b88d.jpg",
+                  "originalUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/7f5242a0428f595b908df9409236b504.jpg",
+                  "preloaderUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/d12e779d368650792be03b8992d78805.jpg",
+                  "smallUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/8696d3c7ddd544cdd554a6006a6ee985.jpg",
+                  "thumbnailUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/87e4d9156308527fe2c6ecaa49eac767.jpg",
+                  "twitterUrl": "https://s3.us-east-2.amazonaws.com/web.loop.production/store/public/a143478c9a19cdfd3163fc5421f5470f.jpg"
+                },
+                "ccliNumber": "7231931",
+                "chordChartLink": "",
+                "communityMultitracksCount": 0,
+                "createdAt": "2025-09-08T09:38:29.417-05:00",
+                "duration": "-",
+                "enhancementMultitracksCount": 0,
+                "liteMultitracksCount": 0,
+                "masterMultitracksCount": 1,
+                "multitracks": [],
+                "patchesCount": 0,
+                "premiumMultitracksCount": 0,
+                "publishedAt": "2025-09-15T13:08:32.981-05:00",
+                "publishingInfo": "\u00a9 2024 Elevation Worship Publishing2 (ASCAP) / Original Wong Publishing (BMI) / Bell Music Publishing (BMI) / Music by Elevation Worship Publishing (BMI) (admin at EssentialMusicPublishing.com) / Three Tulips\r\nDVOUT Music Songs (adm at DVOUT). All rights reserved. Used by permission.",
+                "purchaseCounter": 0,
+                "slug": "goodbye-yesterday-by-maranatha!-music-26344",
+                "songSelectLink": "https://songselect.ccli.com/songs/7231931/goodbye-yesterday",
+                "songwriters": [],
+                "title": "Goodbye Yesterday",
+                "updatedAt": "2025-09-15T13:08:32.982-05:00",
+                "youtubeLink": "https://youtu.be/UfyA-8BiCj8?si=5WKZ6PSJD331bYHK"
               }
             ],
             "views": {}
@@ -13978,46 +13978,43 @@
   },
   "comprehensive_seo_optimizations": {
     "page_title": "Goodbye Yesterday - Elevation Rhythm MultiTrack | Loop Community",
-    "meta_description": "Download the Goodbye Yesterday MultiTrack by Elevation Rhythm. High-quality audio, customizable arrangements & chord charts. Perfect for worship teams. CCLI #7231931",
-    "image_alt_text": "Goodbye Yesterday Album Art by Elevation Rhythm | MultiTrack Download",
-    "seo_content_body": "Get the 'Goodbye Yesterday' MultiTrack for your worship team. This Master track, produced by Elevation Rhythm, is in A\u266d at 150 BPM, ideal for contemporary worship services. Access customizable arrangements and professional-grade stems on Loop Community, the leading resource for worship leaders.",
+    "meta_description": "Download the official Goodbye Yesterday MultiTrack by Elevation Rhythm for your worship team. Key: Ab, BPM: 150. Includes chord charts & FREE Prime app access. Join 100,000+ worship leaders!",
+    "image_alt_text": "Goodbye Yesterday MultiTrack artwork by Elevation Rhythm, available on Loop Community",
+    "seo_content_body": "Elevate your worship experience with the 'Goodbye Yesterday' MultiTrack from Elevation Rhythm, available now on Loop Community! This contemporary Christian track is perfect for dynamic worship services. Access individual instrument stems in the Prime app or download WAV files. Customize the arrangement in Ab key and 150 BPM for your band. Get the chord chart and start leading worship with professional-quality tracks. Join the Loop Community today!",
     "themes_and_categories": [
       "Worship",
       "Contemporary Christian",
       "Elevation Worship",
       "Elevation Rhythm",
-      "MultiTrack",
-      "Master Track",
-      "Victory",
-      "New Beginnings",
-      "Freedom",
+      "MultiTracks",
+      "Praise and Worship",
+      "Youth Worship",
       "Forgiveness",
-      "Overcoming",
-      "Testimony",
-      "Praise",
-      "Mid-Tempo Worship",
-      "Gospel"
+      "New Beginnings",
+      "Moving Forward",
+      "Victory",
+      "Liberation"
     ],
     "internal_linking_suggestions": [
       {
-        "anchor_text": "Elevation Rhythm MultiTracks",
+        "anchor_text": "Elevation Rhythm",
         "relative_url": "/artists/elevationrhythm-0c4865c0-b08a-410c-8f13-eec09824af16"
       },
       {
-        "anchor_text": "Victory Lap album",
-        "relative_url": "/albums/victory-lap-by-elevation-rhythm-8198"
-      },
-      {
-        "anchor_text": "Worship MultiTracks",
+        "anchor_text": "MultiTracks",
         "relative_url": "/multitracks"
       },
       {
-        "anchor_text": "Prime MultiTrack App",
+        "anchor_text": "Prime App",
         "relative_url": "/prime"
       },
       {
-        "anchor_text": "Community Tracks",
-        "relative_url": "/community-tracks"
+        "anchor_text": "Loop Community",
+        "relative_url": "/"
+      },
+      {
+        "anchor_text": "Chord Chart PDF",
+        "relative_url": "/chord-charts/goodbye-yesterday-by-elevation-rhythm-21401"
       }
     ],
     "json_ld_schema": {
@@ -14029,19 +14026,19 @@
       "byArtist": {
         "@type": "MusicGroup",
         "name": "Elevation Rhythm",
-        "url": "https://loopcommunity.com/artists/elevationrhythm-0c4865c0-b08a-410c-8f13-eec09824af16"
+        "url": "https://elevationworship.com/elevation-rhythm/"
       },
       "inAlbum": {
         "@type": "MusicAlbum",
         "name": "Victory Lap",
-        "url": "https://loopcommunity.com/albums/victory-lap-by-elevation-rhythm-8198"
+        "url": "https://music.apple.com/us/album/victory-lap/1807816713"
       },
       "interactionStatistic": {
         "@type": "InteractionCounter",
         "interactionType": {
           "@type": "http://schema.org/LikeAction"
         },
-        "userInteractionCount": "23"
+        "userInteractionCount": 5
       }
     }
   }

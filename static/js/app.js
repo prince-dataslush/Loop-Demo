@@ -137,11 +137,19 @@ class JSONOptimizer {
 
             // Display the full optimized JSON and SEO changes
             this.displayOptimizedJSON(data.full_optimized_json);
-            // Display themes if available
+            // Display themes first
             if (data.optimized_data && data.optimized_data.themes_and_categories) {
                 this.displayThemes(data.optimized_data.themes_and_categories);
             }
-            // Display SEO comparison results
+            // Display scripture passages second
+            if (data.optimized_data && data.optimized_data.relevant_scriptures) {
+                this.displayScriptures(data.optimized_data.relevant_scriptures);
+            }
+            // Display song summary third
+            if (data.optimized_data && data.optimized_data.song_summary) {
+                this.displaySongSummary(data.optimized_data.song_summary);
+            }
+            // Display SEO comparison results last
             this.displaySEOComparison(data.seo_comparison);
 
         } catch (error) {
@@ -199,11 +207,7 @@ class JSONOptimizer {
             return;
         }
         
-        // Create overall score card
-        if (comparisonData.overall_seo_score) {
-            const scoreCard = this.createOverallScoreCard(comparisonData.overall_seo_score);
-            seoGrid.appendChild(scoreCard);
-        }
+        // Overall score card removed as per user request
         
         // Create cards for each SEO improvement
         if (comparisonData.seo_improvements && Array.isArray(comparisonData.seo_improvements)) {
@@ -290,14 +294,64 @@ class JSONOptimizer {
                 ` : ''}
                 <div class="impact-info">
                     <div class="impact-description">${improvement.impact || 'SEO Enhancement'}</div>
-                    ${improvement.score_improvement ? `
-                        <div class="score-improvement">${improvement.score_improvement}</div>
-                    ` : ''}
                 </div>
             </div>
         `;
         
         return card;
+    }
+
+    displayScriptures(scriptures) {
+        const scripturesSection = document.getElementById('scriptures-section');
+        const scripturesGrid = document.getElementById('scriptures-grid');
+        
+        // Clear existing content
+        scripturesGrid.innerHTML = '';
+        
+        if (!scriptures || !Array.isArray(scriptures) || scriptures.length === 0) {
+            scripturesSection.style.display = 'none';
+            return;
+        }
+        
+        // Create scripture cards
+        scriptures.forEach(scripture => {
+            const scriptureCard = document.createElement('div');
+            scriptureCard.className = 'scripture-card';
+            
+            scriptureCard.innerHTML = `
+                <div class="scripture-reference">${scripture.reference}</div>
+                <div class="scripture-text">"${scripture.text}"</div>
+                <div class="scripture-connection">${scripture.connection}</div>
+            `;
+            
+            scripturesGrid.appendChild(scriptureCard);
+        });
+        
+        // Show the scriptures section
+        scripturesSection.style.display = 'block';
+        
+        // Scroll to scriptures section
+        setTimeout(() => {
+            scripturesSection.scrollIntoView({ behavior: 'smooth' });
+        }, 400);
+    }
+
+    displaySongSummary(summary) {
+        const summarySection = document.getElementById('song-summary-section');
+        const summaryContent = document.getElementById('summary-content');
+        
+        if (!summary || summary.trim() === '') {
+            summarySection.style.display = 'none';
+            return;
+        }
+        
+        summaryContent.textContent = summary;
+        summarySection.style.display = 'block';
+        
+        // Scroll to summary section
+        setTimeout(() => {
+            summarySection.scrollIntoView({ behavior: 'smooth' });
+        }, 600);
     }
 
     displayThemes(themes) {

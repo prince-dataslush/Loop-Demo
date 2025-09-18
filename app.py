@@ -172,6 +172,7 @@ def optimize_with_ai():
 
         Please provide SEO optimizations in this exact JSON format:
         {{
+            "song_summary": "A compelling 2-3 sentence summary of this song that captures its essence, themes, and appeal to worship leaders and congregations",
             "page_title": "SEO-optimized title tag for better search rankings",
             "meta_description": "Compelling meta description with social proof for higher CTR",
             "image_alt_text": "Keyword-rich alt text for better accessibility and SEO",
@@ -183,6 +184,18 @@ def optimize_with_ai():
                 "Adoration",
                 "Faith",
                 "Specific themes based on song content and lyrics"
+            ],
+            "relevant_scriptures": [
+                {{
+                    "reference": "Psalm 23:1-3",
+                    "text": "The Lord is my shepherd, I lack nothing. He makes me lie down in green pastures, he leads me beside quiet waters, he refreshes my soul.",
+                    "connection": "How this scripture relates to the song's theme or message"
+                }},
+                {{
+                    "reference": "Isaiah 40:31",
+                    "text": "But those who hope in the Lord will renew their strength. They will soar on wings like eagles; they will run and not grow weary, they will walk and not be faint.",
+                    "connection": "Connection between this verse and the song's spiritual message"
+                }}
             ],
             "internal_linking_suggestions": [
                 {{
@@ -218,12 +231,18 @@ def optimize_with_ai():
 
         Focus on worship music keywords, community engagement, and Loop Community branding.
         
-        IMPORTANT: Generate relevant themes based on the song title, artist, and content. Consider:
+        IMPORTANT: Generate relevant themes and scripture passages based on the song title, artist, and content. Consider:
         - Song title meaning and spiritual themes
         - Artist's typical worship style
         - Musical elements (key, tempo, style)
         - Lyrical themes if apparent from title
         - Worship service contexts where this song would be used
+        
+        For scripture passages, select 2-3 verses that:
+        - Directly relate to the song's spiritual message or theme
+        - Would be meaningful for worship leaders and pastors
+        - Connect to common sermon topics or worship themes
+        - Are well-known and frequently referenced in worship contexts
         """
         
         # Call Gemini API
@@ -357,7 +376,6 @@ def optimize_with_ai():
                     "impact": "Specific impact for this song's SEO",
                     "before": "Extract the actual current title format/template from the original JSON",
                     "after": "The actual optimized page_title value",
-                    "score_improvement": "Calculate realistic percentage based on actual improvement"
                 }},
                 {{
                     "category": "Meta Description Enhancement",
@@ -365,7 +383,6 @@ def optimize_with_ai():
                     "impact": "Specific impact for this song",
                     "before": "Extract actual current meta description or note if missing",
                     "after": "The actual optimized meta_description value",
-                    "score_improvement": "Calculate realistic percentage"
                 }},
                 {{
                     "category": "Image Alt Text Improvement",
@@ -373,7 +390,6 @@ def optimize_with_ai():
                     "impact": "Impact for this specific content",
                     "before": "Current alt text state from original data",
                     "after": "The actual optimized image_alt_text value",
-                    "score_improvement": "Realistic percentage based on actual change"
                 }},
                 {{
                     "category": "Content & Schema Enhancement",
@@ -381,14 +397,8 @@ def optimize_with_ai():
                     "impact": "Specific SEO impact for this content",
                     "before": "Current content/schema state from original data",
                     "after": "Summary of optimized content and schema additions",
-                    "score_improvement": "Realistic percentage"
                 }}
             ],
-            "overall_seo_score": {{
-                "before": "Analyze original data and give realistic score out of 100",
-                "after": "Analyze optimized data and give realistic score out of 100",
-                "improvement": "Calculate actual percentage improvement"
-            }},
             "key_benefits": [
                 "List specific benefits achieved for THIS song based on actual improvements made"
             ]
