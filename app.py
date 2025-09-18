@@ -1,3 +1,6 @@
+from dotenv import load_dotenv
+load_dotenv()
+
 from flask import Flask, render_template, request, jsonify
 import requests
 import pathlib
@@ -8,10 +11,10 @@ import google.generativeai as genai
 import os
 
 
-API_KEY = ""
 
 
-genai.configure(api_key=API_KEY)
+
+genai.configure(api_key=os.getenv("API_KEY"))
 
 # Initialize Flask app
 app = Flask(__name__)
